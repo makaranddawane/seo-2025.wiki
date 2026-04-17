@@ -1,1601 +1,1615 @@
-"<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="ExtraaEdge CRM">
-<meta name="theme-color" content="#19335D">
-<meta name="mobile-web-app-capable" content="yes">
-<title>Best AI-Powered Admissions CRM Software India | ExtraaEdge</title>
-<meta name="description" content="ExtraaEdge AI-Powered Admissions CRM with VidyaGPT helps 500+ Indian institutes automate admissions, reduce lead leakage &amp; boost enrollment with generative AI. Demo available.">
-<link rel="canonical" href="https://www.extraaedge.com/admissions-crm-software">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-/* ===== RESET ===== */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Open Sans',sans-serif;background:#f4f6fb;color:#1c2a3a;line-height:1.6;overflow-x:hidden;-webkit-text-size-adjust:100%;-webkit-smooth-scrolling:touch;-ms-touch-action:none;touch-action:none}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button{font-family:inherit;-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer}a{-webkit-user-select:none;-webkit-touch-callout:none;user-select:none}
-:root{
-  --brand:#19335D;--brand-dk:#0f2040;--brand-lt:#e8eef8;--brand-mid:#2a4a7f;
-  --accent:#DE6E30;--accent-dk:#c45a22;--accent-lt:#fff0e8;--accent2:#00c896;
-  --ai:#19335D;--ai-lt:#e8eef8;--ai-glow:rgba(25,51,93,.25);
-  --bg:#f4f6fb;--dark:#0d1a2e;--text:#1c2a3a;--muted:#5a6a80;--border:#dce3ef;
-  --hero-grad:linear-gradient(135deg,#0a1628 0%,#19335D 55%,#2a4a7f 100%);
-  --shadow-sm:0 2px 16px rgba(25,51,93,.08);
-  --shadow-md:0 12px 48px rgba(25,51,93,.15);
-  --r:14px;
-  --font-head:'Poppins',sans-serif;
-  --font-body:'Open Sans',sans-serif;
-}
-/* ===== AI GLOW UTILITY ===== */
-.ai-glow{box-shadow:0 0 0 1px rgba(25,51,93,.2),0 8px 32px var(--ai-glow)}
-.ai-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#19335D,#2a4a7f);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 11px;border-radius:50px}
-.ai-badge::before{content:'✦';font-size:9px}
-/* ===== UTILITY ===== */
-.section-inner{max-width:1180px;margin:0 auto;padding:0 28px}
-.section-tag{display:inline-block;background:var(--brand-lt);color:var(--brand);font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:14px}
-.section-title{font-family:var(--font-head);font-size:clamp(22px,2.8vw,36px);font-weight:800;color:var(--dark);line-height:1.15;letter-spacing:-.4px;margin-bottom:14px}
-.section-sub{color:var(--muted);font-size:15.5px;max-width:580px;line-height:1.75}
-.section-head{margin-bottom:48px}
-.section-head.center{text-align:center}
-.section-head.center .section-sub{margin:0 auto}
-/* ===== CONTACT FABS ===== */
-.contact-fabs{position:fixed;left:20px;bottom:28px;z-index:151;display:flex;flex-direction:column;gap:12px}
-.fab-btn{display:flex;align-items:center;justify-content:center;gap:0;padding:13px;border-radius:50px;font-size:13px;font-weight:700;text-decoration:none;color:#fff;white-space:nowrap;box-shadow:0 4px 18px rgba(0,0,0,.22);transition:gap .25s ease,padding .25s ease,max-width .25s ease,transform .2s ease,box-shadow .25s ease;overflow:hidden;max-width:50px;min-width:50px;min-height:50px;-webkit-tap-highlight-color:transparent}
-.fab-btn:hover{gap:8px;padding:13px 18px;max-width:180px;transform:translateY(-2px)}
-.fab-wa{background:#25d366;box-shadow:0 4px 18px rgba(37,211,102,.4)}
-.fab-wa:hover{box-shadow:0 8px 28px rgba(37,211,102,.55)}
-.fab-call{background:var(--brand);box-shadow:0 4px 18px rgba(25,51,93,.38)}
-.fab-call:hover{box-shadow:0 8px 28px rgba(25,51,93,.55)}
-.fab-icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:24px;height:24px}
-.fab-label{font-size:13px;font-weight:700;opacity:0;max-width:0;overflow:hidden;transition:opacity .2s ease .05s,max-width .25s ease;white-space:nowrap}
-.fab-btn:hover .fab-label{opacity:1;max-width:120px}
-@media(max-width:600px){
-  .contact-fabs{left:12px;bottom:18px;gap:10px}
-  .fab-btn{padding:12px;min-width:46px;max-width:46px}
-  .fab-btn:hover{gap:0;padding:12px;max-width:46px;transform:none}
-  .fab-btn:hover .fab-label{opacity:0;max-width:0}
-}
-/* ===== BUTTONS ===== */
-.btn-primary{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:8px;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;letter-spacing:.2px;min-height:44px;-webkit-tap-highlight-color:transparent}
-.btn-primary:hover{background:var(--accent-dk);transform:translateY(-1px);box-shadow:0 6px 20px rgba(222,110,48,.38)}
-.btn-ghost{display:inline-flex;align-items:center;gap:7px;color:#fff;font-size:13px;font-weight:600;text-decoration:none;padding:8px 17px;border-radius:8px;border:1.5px solid rgba(255,255,255,.22);transition:background .2s,border-color .2s;white-space:nowrap}
-.btn-ghost:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.5)}
-.btn-hero{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:10px;border:none;cursor:pointer;box-shadow:0 8px 24px rgba(222,110,48,.38);transition:transform .25s,box-shadow .25s;white-space:nowrap;letter-spacing:.2px;min-height:48px;-webkit-tap-highlight-color:transparent}
-.btn-hero:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(222,110,48,.52)}
-.btn-hero-outline{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff;font-size:15px;font-weight:600;text-decoration:none;padding:13px 26px;border-radius:10px;border:2px solid rgba(255,255,255,.3);transition:border-color .25s,background .25s;white-space:nowrap}
-.btn-hero-outline:hover{border-color:rgba(255,255,255,.7);background:rgba(255,255,255,.08)}
-.btn-ai{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#19335D,#2a4a7f);color:#fff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:10px;border:none;cursor:pointer;box-shadow:0 8px 24px rgba(25,51,93,.35);transition:transform .25s,box-shadow .25s;white-space:nowrap}
-.btn-ai:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(25,51,93,.5)}
-/* ===== ANNOUNCEMENT BAR ===== */
-.announce-bar{background:linear-gradient(90deg,#19335D,#DE6E30);color:#fff;text-align:center;padding:9px 16px;font-size:12.5px;font-weight:500;line-height:1.4}
-.announce-bar strong{font-weight:700}
-.announce-bar a{color:#fff;font-weight:700;text-decoration:underline;margin-left:4px;white-space:nowrap}
-@media(max-width:600px){.announce-bar{font-size:11px;padding:7px 12px}}
-/* ===== NAVBAR ===== */
-.nav{position:sticky;top:0;z-index:200;background:rgba(10,22,40,.97);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.06);transition:box-shadow .3s}
-.nav::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#19335D,#DE6E30,#f0a060,#2a4a7f);z-index:1}
-.nav.scrolled{box-shadow:0 4px 32px rgba(0,0,0,.4)}
-.nav-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;height:60px;padding:0 28px;gap:0}
-.nav-logo{display:flex;align-items:center;text-decoration:none;flex-shrink:0;margin-right:28px}
-.nav-logo img{height:28px;filter:brightness(10);display:block}
-.nav-logo-text{display:none;color:#fff;font-family:var(--font-head);font-size:18px;font-weight:800}
-.nav-links{display:flex;align-items:center;flex:1}
-.nav-pill{display:flex;align-items:center;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:50px;padding:3px 3px;gap:1px}
-.nav-link{color:rgba(255,255,255,.65);font-size:13px;font-weight:500;text-decoration:none;padding:5px 12px;border-radius:50px;transition:color .15s,background .15s;white-space:nowrap;line-height:1.2}
-.nav-link:hover{color:#fff;background:rgba(255,255,255,.1)}
-.nav-link.active{color:#fff;background:rgba(255,255,255,.12);font-weight:600}
-.nav-link.ai-link{color:#DE6E30}
-.nav-link.ai-link:hover{color:#fff;background:rgba(222,110,48,.25)}
-.nav-cta{margin-left:auto;flex-shrink:0}
-.nav-cta .btn-primary{font-size:13px;padding:8px 18px;border-radius:50px;background:var(--accent)}
-.nav-hamburger{display:none;align-items:center;justify-content:center;width:36px;height:36px;cursor:pointer;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:8px;transition:background .2s;margin-left:auto;flex-shrink:0;flex-direction:column;gap:4px;padding:8px}
-.nav-hamburger:hover{background:rgba(255,255,255,.14)}
-.nav-hamburger span{display:block;height:1.5px;width:100%;background:#fff;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
-.nav-hamburger.open span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
-.nav-hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
-.nav-hamburger.open span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
-.mobile-menu{display:none;position:fixed;top:63px;left:0;right:0;bottom:0;z-index:199;background:#0a1628;flex-direction:column;overflow-y:auto}
-.mobile-menu.open{display:flex}
-.mobile-menu-inner{padding:16px 16px 52px;display:flex;flex-direction:column;gap:2px;flex:1}
-.mobile-sep{height:1px;background:rgba(255,255,255,.07);margin:10px 0}
-.m-link{color:rgba(255,255,255,.78);text-decoration:none;font-size:15px;font-weight:500;padding:12px 14px;border-radius:10px;display:flex;align-items:center;gap:12px;transition:background .15s,color .15s}
-.m-link:hover,.m-link:active{color:#fff;background:rgba(255,255,255,.08)}
-.m-link-icon{width:30px;height:30px;background:rgba(255,255,255,.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
-.m-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;font-size:15px;font-weight:700;padding:14px;border-radius:12px;text-decoration:none;margin-top:8px;box-shadow:0 4px 20px rgba(222,110,48,.38);transition:background .2s}
-.m-cta:hover{background:var(--accent-dk)}
-/* ===== HERO ===== */
-.hero{background:var(--hero-grad);position:relative;overflow:hidden;padding:72px 28px 0}
-.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
-.hero::after{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(222,110,48,.15),transparent 70%);right:-100px;top:-100px;border-radius:50%;pointer-events:none}
-.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:center;position:relative;z-index:1}
-.hero-widget{}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(222,110,48,.18);border:1px solid rgba(222,110,48,.35);color:#f5a96e;font-size:12px;font-weight:600;padding:5px 13px;border-radius:50px;margin-bottom:12px;letter-spacing:.4px}
-.hero-badge .star{color:#ffd700}
-.hero-ai-tag{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,rgba(25,51,93,.22),rgba(42,74,127,.14));border:1px solid rgba(222,110,48,.28);color:#f5a96e;font-size:11.5px;font-weight:700;padding:5px 13px;border-radius:50px;margin-bottom:16px;letter-spacing:.6px;text-transform:uppercase}
-.hero-ai-tag .ai-pulse{width:6px;height:6px;border-radius:50%;background:#DE6E30;animation:pulse 1.5s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
-.hero h1{font-family:var(--font-head);font-size:clamp(28px,4vw,52px);font-weight:800;color:#fff;line-height:1.08;margin-bottom:18px;letter-spacing:-.6px}
-.hero h1 em{font-style:normal;background:linear-gradient(135deg,#DE6E30,#f5a96e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.hero-sub{color:rgba(255,255,255,.78);font-size:16.5px;margin-bottom:32px;max-width:530px;line-height:1.72}
-.hero-sub strong{color:#fff}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
-.hero-trust{display:flex;gap:20px;flex-wrap:wrap}
-.trust-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.72);font-size:13px;font-weight:500}
-.trust-item strong{color:#fff;font-size:15px;font-weight:700}
-.trust-dot{width:5px;height:5px;border-radius:50%;background:var(--accent2);flex-shrink:0}
-.hero-wave{display:block;width:100%;margin-top:64px;line-height:0}
-/* ===== VIDYA AI STRIP ===== */
-.vidya-strip{background:linear-gradient(135deg,#0a1628,#19335D,#0a1628);padding:52px 28px;position:relative;overflow:hidden;border-top:1px solid rgba(222,110,48,.2);border-bottom:1px solid rgba(222,110,48,.2)}
-.vidya-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(222,110,48,.1),transparent);pointer-events:none}
-.vidya-strip-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
-.vidya-strip-text .section-tag{background:rgba(222,110,48,.18);color:#f5a96e}
-.vidya-strip-text h2{font-family:var(--font-head);font-size:clamp(22px,2.8vw,34px);font-weight:800;color:#fff;line-height:1.15;margin-bottom:14px;letter-spacing:-.3px}
-.vidya-strip-text p{color:rgba(255,255,255,.68);font-size:15.5px;line-height:1.76;margin-bottom:24px}
-.vidya-three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-.vidya-card{background:rgba(255,255,255,.05);border:1px solid rgba(222,110,48,.25);border-radius:14px;padding:18px 16px;text-align:center;transition:all .3s}
-.vidya-card:hover{background:rgba(222,110,48,.1);border-color:rgba(222,110,48,.4);transform:translateY(-3px)}
-.vidya-card-icon{font-size:26px;margin-bottom:9px}
-.vidya-card h4{font-family:var(--font-head);font-size:13px;font-weight:700;color:#fff;margin-bottom:5px}
-.vidya-card p{font-size:12px;color:rgba(255,255,255,.5);line-height:1.55}
-.vidya-stat-pill{display:inline-block;background:linear-gradient(135deg,#DE6E30,#f5a96e);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:50px;margin-top:8px}
-.vidya-metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.vm-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:20px;position:relative;overflow:hidden}
-.vm-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#DE6E30,#f5a96e)}
-.vm-num{font-family:var(--font-head);font-size:32px;font-weight:800;color:#fff;line-height:1;margin-bottom:4px}
-.vm-num span{color:#DE6E30}
-.vm-label{font-size:12px;color:rgba(255,255,255,.5);line-height:1.4}
-@media(max-width:860px){
-  .vidya-strip-inner{grid-template-columns:1fr;gap:32px}
-  .vidya-three{grid-template-columns:1fr 1fr 1fr}
-}
-@media(max-width:600px){
-  .vidya-three{grid-template-columns:1fr 1fr}
-  .vidya-metrics{grid-template-columns:1fr 1fr}
-}
-/* ===== HERO FORM ===== */
-.hero-form-card{background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 32px 80px rgba(0,0,0,.28);position:relative;z-index:2;margin-bottom:-56px;margin-left:-20px;border-top:4px solid var(--accent)}
-.form-card-head{text-align:center;margin-bottom:20px}
-.form-card-head h3{font-family:var(--font-head);font-size:19px;font-weight:800;color:var(--dark);margin-bottom:5px}
-.form-card-head p{color:var(--muted);font-size:13px}
-.form-group{margin-bottom:12px}
-.form-group label{display:block;font-size:12px;font-weight:600;color:var(--text);margin-bottom:5px;letter-spacing:.2px}
-.req{color:var(--accent)}
-.form-group input,.form-group select{width:100%;padding:12px 13px;border:1.5px solid var(--border);border-radius:8px;font-size:13.5px;font-family:var(--font-body);color:var(--dark);background:#fafbff;transition:border-color .2s,box-shadow .2s;outline:none;-webkit-appearance:none;-moz-appearance:none;appearance:none;box-sizing:border-box;min-height:44px;-webkit-tap-highlight-color:transparent}
-.form-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235a6a80' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:36px}
-.form-group input:focus,.form-group select:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(25,51,93,.1);background:#fff}
-.form-group input.err,.form-group select.err{border-color:#e53e3e;box-shadow:0 0 0 3px rgba(229,62,62,.09)}
-.field-err{color:#e53e3e;font-size:11px;margin-top:4px;display:none}
-.field-err.show{display:block}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.form-submit{width:100%;background:var(--accent);color:#fff;font-size:15px;font-weight:700;font-family:inherit;padding:14px;border-radius:10px;border:none;cursor:pointer;margin-top:6px;letter-spacing:.3px;transition:background .25s,transform .2s,box-shadow .25s}
-.form-submit:hover{background:var(--accent-dk);transform:translateY(-1px);box-shadow:0 8px 24px rgba(222,110,48,.32)}
-.form-submit:disabled{background:#a0aec0;cursor:not-allowed;transform:none;box-shadow:none}
-.form-note{text-align:center;font-size:11px;color:var(--muted);margin-top:10px;display:flex;align-items:center;justify-content:center;gap:5px}
-.form-note::before{content:'🔒'}
-.success-msg{display:none;background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:22px;text-align:center;color:#166534}
-.success-msg.show{display:block}
-.success-msg h4{font-size:17px;font-weight:700;margin-bottom:7px}
-.success-msg p{font-size:13px;color:#15803d}
-@media(max-width:768px){
-  .hero-form-card{padding:24px 20px;margin-bottom:-32px;margin-left:-20px;border-radius:16px}
-  .form-card-head h3{font-size:17px;margin-bottom:4px}
-  .form-card-head p{font-size:12px}
-  .form-group{margin-bottom:10px}
-  .form-row{gap:8px}
-  .form-group input,.form-group select{padding:9px 12px;font-size:13px;border-radius:6px}
-  .form-group select{background-position:right 10px center;padding-right:32px}
-  .form-submit{padding:12px;font-size:14px;margin-top:4px;border-radius:8px}
-}
-@media(max-width:600px){
-  .hero-form-card{padding:20px 16px;margin-bottom:-20px;margin-left:-20px;border-radius:14px;box-shadow:0 16px 48px rgba(0,0,0,.18)}
-  .form-card-head{margin-bottom:16px}
-  .form-card-head h3{font-size:15px}
-  .form-card-head p{font-size:11.5px}
-  .form-group label{font-size:11.5px}
-  .form-group input,.form-group select{padding:8px 11px;font-size:12.5px;border-radius:6px}
-  .form-group select{padding-right:30px;background-position:right 9px center}
-  .form-submit{padding:10px 12px;font-size:13px;margin-top:2px;border-radius:6px}
-  .form-note{font-size:10px;margin-top:8px}
-}
-/* ===== LOGOS ===== */
-.logos-section{background:#fff;padding:44px 0 36px;overflow:hidden}
-.logos-title{text-align:center;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1.6px;text-transform:uppercase;margin-bottom:24px}
-.marquee-wrapper{overflow:hidden;position:relative}
-.marquee-wrapper::before,.marquee-wrapper::after{content:'';position:absolute;top:0;bottom:0;width:100px;z-index:2;pointer-events:none}
-.marquee-wrapper::before{left:0;background:linear-gradient(to right,#fff,transparent)}
-.marquee-wrapper::after{right:0;background:linear-gradient(to left,#fff,transparent)}
-.marquee-track{display:flex;gap:44px;animation:marquee 40s linear infinite;width:max-content}
-.marquee-track:hover{animation-play-state:paused}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.logo-item{flex-shrink:0;height:44px;display:flex;align-items:center;justify-content:center;filter:grayscale(1) opacity(.5);transition:filter .3s}
-.logo-item:hover{filter:grayscale(0) opacity(1)}
-.logo-item img{height:34px;width:auto;max-width:120px;object-fit:contain}
-/* ===== STATS ===== */
-.stats-bar{background:var(--brand);padding:40px 28px;position:relative;overflow:hidden}
-.stats-bar::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
-.stats-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:0;text-align:center;position:relative}
-.stat-item{color:#fff;padding:8px 16px;position:relative}
-.stat-item:not(:last-child)::after{content:'';position:absolute;right:0;top:50%;transform:translateY(-50%);width:1px;height:50px;background:rgba(255,255,255,.15)}
-.stat-num{font-family:var(--font-head);font-size:clamp(26px,3vw,40px);font-weight:800;color:#fff;line-height:1;margin-bottom:6px;letter-spacing:-.5px}
-.stat-num span{color:#DE6E30;font-weight:700}
-.stat-label{font-size:12px;color:rgba(255,255,255,.78);font-weight:500;line-height:1.4;max-width:120px;margin:0 auto}
-/* ===== SECTIONS ===== */
-section{padding:72px 0}
-/* ===== WHAT IS CRM ===== */
-.what-is{background:#fff}
-.what-is-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.what-is-content p{color:var(--muted);font-size:15.5px;line-height:1.8;margin-bottom:16px}
-.what-is-content p strong{color:var(--dark)}
-.stat-highlight{background:var(--accent-lt);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:18px 22px;margin-top:24px}
-.stat-highlight p{color:var(--text);font-size:14px;margin:0;line-height:1.7}
-.stat-highlight strong{color:var(--accent);font-size:18px}
-.what-is-visual{background:linear-gradient(135deg,var(--brand-lt),#d6e0ff);border-radius:20px;padding:36px;position:relative;overflow:hidden}
-.lifecycle-steps{display:flex;flex-direction:column;gap:0}
-.lifecycle-step{display:flex;align-items:flex-start;gap:14px;padding:14px 0;position:relative}
-.lifecycle-step:not(:last-child)::after{content:'';position:absolute;left:17px;top:48px;width:2px;height:calc(100% - 18px);background:linear-gradient(to bottom,var(--brand),rgba(25,51,93,.1))}
-.step-icon{width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;box-shadow:0 4px 12px rgba(25,51,93,.28);position:relative;z-index:1}
-.step-icon.ai-step{background:linear-gradient(135deg,#DE6E30,#f5a96e);box-shadow:0 4px 12px rgba(222,110,48,.3)}
-.step-text h4{font-size:14px;font-weight:700;color:var(--dark);margin-bottom:2px}
-.step-text p{font-size:13px;color:var(--muted)}
-.ai-indicator{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;color:#DE6E30;background:rgba(222,110,48,.1);padding:2px 7px;border-radius:50px;margin-left:6px}
-/* ===== FEATURES ===== */
-.features{background:var(--bg)}
-.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:64px 0;border-bottom:1px solid var(--border)}
-.feature-row:last-child{border-bottom:none}
-.feature-row.reverse .feat-text{order:2}
-.feature-row.reverse .feat-visual{order:1}
-.feature-row.alt-bg{background:#fff;margin:0 -28px;padding:64px 28px}
-.feat-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--accent);color:#fff;font-size:13px;font-weight:800;border-radius:9px;margin-bottom:16px}
-.feat-num.ai-num{background:linear-gradient(135deg,#19335D,#2a4a7f)}
-.feat-text h3{font-family:var(--font-head);font-size:clamp(18px,2vw,26px);font-weight:800;color:var(--dark);line-height:1.18;margin-bottom:12px;letter-spacing:-.25px}
-.feat-desc{font-size:15px;color:var(--muted);line-height:1.78;margin-bottom:20px}
-.feat-bullets{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:24px}
-.feat-bullets li{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--text);line-height:1.6}
-.feat-bullets li::before{content:'';flex-shrink:0;margin-top:4px;width:17px;height:17px;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='9' cy='9' r='9' fill='%2319335D' fill-opacity='0.1'/%3E%3Cpath d='M5 9l3 3 5-5' stroke='%2319335D' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
-.feat-bullets.ai-bullets li::before{background:url("data:image/svg+xml,%3Csvg viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='9' cy='9' r='9' fill='%23DE6E30' fill-opacity='0.12'/%3E%3Cpath d='M5 9l3 3 5-5' stroke='%23DE6E30' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
-.feat-link{display:inline-flex;align-items:center;gap:6px;color:var(--brand);font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--brand-lt);padding-bottom:2px;transition:border-color .2s,gap .2s}
-.feat-link:hover{border-color:var(--brand);gap:10px}
-.feature-tag{display:inline-block;background:var(--brand-lt);color:var(--brand);font-size:11px;font-weight:700;padding:3px 10px;border-radius:50px;margin-top:12px;letter-spacing:.5px}
-.feature-tag.ai-tag{background:rgba(222,110,48,.1);color:#DE6E30}
-.feat-visual{position:relative;display:flex;align-items:center;justify-content:center}
-.feat-img-wrap{width:100%;border-radius:18px;overflow:hidden;box-shadow:0 20px 56px rgba(25,51,93,.14);background:linear-gradient(135deg,#e8eeff,#d0dcff);border:1px solid rgba(25,51,93,.09);transition:transform .4s,box-shadow .4s}
-.feat-img-wrap:hover{transform:translateY(-5px) scale(1.005);box-shadow:0 28px 72px rgba(25,51,93,.2)}
-.feat-img-wrap.ai-wrap{background:linear-gradient(135deg,#fff0e8,#ffe0cc);border-color:rgba(222,110,48,.15);box-shadow:0 20px 56px rgba(222,110,48,.1)}
-.feat-img-wrap.ai-wrap:hover{box-shadow:0 28px 72px rgba(222,110,48,.2)}
-.feat-img-wrap img{width:100%;height:auto;object-fit:contain}
-.feat-badge{position:absolute;background:#fff;border-radius:12px;padding:9px 15px;box-shadow:0 8px 28px rgba(0,0,0,.1);font-size:12.5px;font-weight:700;color:var(--dark);display:flex;align-items:center;gap:7px;white-space:nowrap;border:1px solid var(--border);z-index:2;animation:bfloat 3s ease-in-out infinite}
-@keyframes bfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.feat-badge.top-right{top:-12px;right:-12px;animation-delay:0s}
-.feat-badge.bottom-left{bottom:-12px;left:-12px;animation-delay:1.5s}
-.bdot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
-.bdot.green{background:var(--accent2)}
-.bdot.orange{background:var(--accent)}
-.bdot.purple{background:#19335D}
-/* ===== EMPATHY SECTION ===== */
-.empathy-section{background:linear-gradient(135deg,#0a1628 0%,#19335D 50%,#0a1628 100%);padding:72px 28px;position:relative;overflow:hidden}
-.empathy-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 30% 50%,rgba(222,110,48,.12),transparent),radial-gradient(ellipse 40% 50% at 70% 50%,rgba(25,51,93,.2),transparent);pointer-events:none}
-.empathy-inner{max-width:1180px;margin:0 auto;position:relative;z-index:1}
-.empathy-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:48px}
-.empathy-section .section-tag{background:rgba(222,110,48,.2);color:#f5a96e}
-.empathy-section .section-title{color:#fff}
-.empathy-section .section-sub{color:rgba(255,255,255,.58)}
-.empathy-classifiers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ec-card{background:rgba(255,255,255,.04);border:1px solid rgba(222,110,48,.2);border-radius:12px;padding:16px 14px;transition:all .3s}
-.ec-card:hover{background:rgba(222,110,48,.08);border-color:rgba(222,110,48,.35);transform:translateY(-2px)}
-.ec-icon{font-size:20px;margin-bottom:8px}
-.ec-card h4{font-size:13px;font-weight:700;color:#fff;margin-bottom:3px}
-.ec-card p{font-size:11.5px;color:rgba(255,255,255,.45);line-height:1.5}
-.empathy-stats{display:flex;flex-direction:column;gap:20px}
-.est-item{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:18px 20px}
-.est-num{font-family:var(--font-head);font-size:30px;font-weight:800;color:#fff;min-width:80px;line-height:1}
-.est-num span{color:#DE6E30}
-.est-text h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:2px}
-.est-text p{font-size:12.5px;color:rgba(255,255,255,.45)}
-@media(max-width:860px){.empathy-grid{grid-template-columns:1fr;gap:28px}.empathy-classifiers{grid-template-columns:1fr 1fr 1fr}.empathy-stats{flex-direction:row;flex-wrap:wrap}}
-@media(max-width:600px){.empathy-classifiers{grid-template-columns:1fr 1fr}.empathy-stats{flex-direction:column}}
-/* ===== WHY ===== */
-.why-section{background:linear-gradient(160deg,#0a1628 0%,#19335D 100%);color:#fff}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-.why-section .section-title{color:#fff}
-.why-section .section-sub{color:rgba(255,255,255,.6)}
-.why-section .section-tag{background:rgba(255,255,255,.1);color:rgba(255,255,255,.82)}
-.why-table{width:100%;border-collapse:collapse;margin-top:28px}
-.why-table th{font-size:11px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;padding:11px 15px;text-align:left}
-.why-table th:first-child{color:#DE6E30}
-.why-table th:last-child{color:rgba(255,255,255,.38)}
-.why-table td{padding:13px 15px;border-top:1px solid rgba(255,255,255,.07);font-size:13px;vertical-align:top}
-.why-table td:first-child{color:rgba(255,255,255,.88);font-weight:500}
-.why-table td:last-child{color:rgba(255,255,255,.42);font-size:12px}
-.why-check{color:#DE6E30;margin-right:5px}
-.advantage-list{display:flex;flex-direction:column;gap:14px;margin-top:32px}
-.advantage-item{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:16px 18px;transition:background .2s}
-.advantage-item:hover{background:rgba(255,255,255,.09)}
-.advantage-item.ai-advantage{background:rgba(222,110,48,.08);border-color:rgba(222,110,48,.2)}
-.advantage-item.ai-advantage:hover{background:rgba(222,110,48,.14)}
-.adv-icon{width:40px;height:40px;background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
-.adv-icon.ai-icon{background:linear-gradient(135deg,#DE6E30,#f5a96e)}
-.adv-text h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:3px}
-.adv-text p{font-size:13px;color:rgba(255,255,255,.52);line-height:1.6}
-.quote-block{margin-top:28px;background:rgba(255,255,255,.05);border-radius:12px;padding:22px;border:1px solid rgba(255,255,255,.07)}
-.quote-block p{color:rgba(255,255,255,.88);font-size:14px;line-height:1.7;font-style:italic}
-.quote-block p strong{color:#a8c4e8}
-.quote-block .quote-attr{color:rgba(255,255,255,.42);font-size:12px;margin-top:10px;font-style:normal}
-/* ===== WHO ===== */
-.who-section{background:#fff}
-.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.who-card{border:1.5px solid var(--border);border-radius:var(--r);padding:26px 22px;transition:all .3s;position:relative;overflow:hidden}
-.who-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--accent);transform:scaleY(0);transition:transform .3s;transform-origin:bottom}
-.who-card:hover{border-color:var(--brand);box-shadow:var(--shadow-md);transform:translateY(-4px)}
-.who-card:hover::before{transform:scaleY(1)}
-.who-icon{font-size:30px;margin-bottom:12px}
-.who-card h3{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:7px}
-.who-card p{font-size:13px;color:var(--muted);line-height:1.65}
-/* ===== TESTIMONIALS ===== */
-.testimonials{background:var(--bg)}
-.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.testimonial-card{background:#fff;border-radius:var(--r);padding:24px;box-shadow:var(--shadow-sm);border:1px solid var(--border);position:relative}
-.testimonial-card::before{content:'"';font-family:var(--font-head);font-size:64px;color:var(--brand-lt);position:absolute;top:14px;right:20px;line-height:1}
-.stars{color:#ffd700;font-size:15px;margin-bottom:12px}
-.testimonial-card p{font-size:13.5px;color:var(--text);line-height:1.72;margin-bottom:18px;font-style:italic}
-.reviewer{display:flex;align-items:center;gap:11px}
-.reviewer-avatar{width:42px;height:42px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;flex-shrink:0}
-.reviewer-info h4{font-size:13.5px;font-weight:700;color:var(--dark)}
-.reviewer-info p{font-size:12px;color:var(--muted)}
-.video-thumb{position:relative;border-radius:10px;overflow:hidden;cursor:pointer;margin-bottom:4px;aspect-ratio:16/9;background:#000}
-.video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s,opacity .3s}
-.video-thumb:hover img{transform:scale(1.04);opacity:.82}
-.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 2px 8px rgba(0,0,0,.4));transition:transform .2s}
-.video-thumb:hover .play-btn{transform:translate(-50%,-50%) scale(1.1)}
-.video-iframe-wrap iframe{width:100%;aspect-ratio:16/9;border-radius:10px;border:none;display:block}
-.reviewer-photo{width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0}
-/* ===== PRODUCT FEATURES GRID ===== */
-.product-features{background:#fff}
-.pf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
-.pf-card{background:var(--bg);border:1.5px solid var(--border);border-radius:12px;padding:22px 18px;transition:all .3s;cursor:default}
-.pf-card:hover{border-color:var(--brand);background:var(--brand-lt);transform:translateY(-4px);box-shadow:var(--shadow-md)}
-.pf-card:hover .pf-icon{background:var(--brand);color:#fff}
-.pf-card.ai-card:hover{border-color:#DE6E30;background:rgba(222,110,48,.06)}
-.pf-card.ai-card:hover .pf-icon{background:linear-gradient(135deg,#DE6E30,#f5a96e)}
-.pf-icon{width:46px;height:46px;border-radius:11px;background:var(--brand-lt);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:13px;transition:background .3s,color .3s}
-.pf-icon.ai-icon-bg{background:rgba(222,110,48,.1)}
-.pf-card h3{font-size:14px;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3}
-.pf-card h3 a{color:inherit;text-decoration:none}
-.pf-card p{font-size:12.5px;color:var(--muted);line-height:1.6}
-/* ===== ROI SECTION ===== */
-.roi-section{background:linear-gradient(135deg,#fff0e8,#fff5e8);padding:72px 28px}
-.roi-inner{max-width:1100px;margin:0 auto}
-.roi-table-wrap{overflow-x:auto;margin-top:32px;border-radius:16px;box-shadow:0 8px 32px rgba(222,110,48,.12)}
-.roi-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
-.roi-table thead{background:linear-gradient(135deg,#19335D,#2a4a7f)}
-.roi-table thead th{color:#fff;font-size:13px;font-weight:700;padding:16px 20px;text-align:left;letter-spacing:.3px}
-.roi-table tbody td{padding:14px 20px;font-size:14px;border-bottom:1px solid var(--border);color:var(--text)}
-.roi-table tbody tr:last-child td{border-bottom:none}
-.roi-table .old-val{color:var(--muted)}
-.roi-table .new-val{color:#19335D;font-weight:700}
-.roi-table .impact-val{color:#DE6E30;font-weight:700}
-.roi-highlight{background:linear-gradient(135deg,#19335D,#2a4a7f);color:#fff;border-radius:16px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:24px;flex-wrap:wrap}
-.roi-highlight h3{font-family:var(--font-head);font-size:28px;font-weight:800;color:#fff}
-.roi-highlight p{color:rgba(255,255,255,.75);font-size:14px;margin-top:4px}
-.roi-highlight .roi-big{font-family:var(--font-head);font-size:52px;font-weight:800;color:#fff;line-height:1}
-.roi-highlight .roi-big span{font-size:24px;color:#DE6E30}
-@media(max-width:700px){.roi-highlight{flex-direction:column;text-align:center}}
-/* ===== MODERN CTA ===== */
-.modern-cta{background:linear-gradient(135deg,#0a1628 0%,#19335D 55%,#2a4a7f 100%);padding:72px 28px;overflow:hidden;position:relative}
-.modern-cta::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
-.modern-cta-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:center;position:relative}
-.modern-cta-text .section-tag{background:rgba(255,255,255,.12);color:rgba(255,255,255,.88)}
-.modern-cta-text h2{font-family:var(--font-head);font-size:clamp(22px,2.8vw,36px);font-weight:800;color:#fff;line-height:1.18;letter-spacing:-.3px;margin-bottom:14px}
-.modern-cta-text p{color:rgba(255,255,255,.75);font-size:16px;line-height:1.72;margin-bottom:28px;max-width:480px}
-.modern-cta-img{border-radius:18px;overflow:hidden;box-shadow:0 28px 72px rgba(0,0,0,.38);position:relative}
-.modern-cta-img img{width:100%;height:auto;object-fit:cover;display:block}
-/* ===== INTEGRATIONS ===== */
-.integrations{background:#fff}
-.integrations-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:40px}
-.integration-badge{display:flex;flex-direction:column;align-items:center;gap:7px;padding:18px 10px;background:var(--bg);border-radius:12px;border:1.5px solid var(--border);transition:all .25s;cursor:default}
-.integration-badge:hover{border-color:var(--brand);background:var(--brand-lt);transform:translateY(-3px);box-shadow:var(--shadow-sm)}
-.int-icon{font-size:26px}
-.integration-badge span{font-size:11.5px;font-weight:600;color:var(--muted);text-align:center}
-/* ===== FAQS ===== */
-.faqs{background:var(--bg)}
-.faq-list{max-width:780px;margin:0 auto}
-.faq-item{border-bottom:1px solid var(--border)}
-.faq-question{width:100%;background:none;border:none;text-align:left;padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-size:15.5px;font-weight:700;color:var(--dark);transition:color .2s;font-family:var(--font-body);min-height:48px;-webkit-tap-highlight-color:transparent}
-.faq-question:hover{color:var(--brand)}
-.faq-chevron{width:26px;height:26px;border-radius:50%;background:var(--brand-lt);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:13px;color:var(--brand);transition:transform .25s,background .25s,color .25s}
-.faq-item.open .faq-chevron{transform:rotate(180deg);background:var(--brand);color:#fff}
-.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
-.faq-item.open .faq-answer{max-height:500px}
-.faq-answer p{font-size:14.5px;color:var(--muted);line-height:1.75;padding-bottom:22px}
-/* ===== FINAL CTA ===== */
-.final-cta{background:var(--hero-grad);padding:80px 28px;text-align:center;position:relative;overflow:hidden}
-.final-cta::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(222,110,48,.12),transparent);top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%}
-.final-cta h2{font-family:var(--font-head);font-size:clamp(24px,3.5vw,46px);font-weight:800;color:#fff;margin-bottom:14px;position:relative}
-.final-cta > p{color:rgba(255,255,255,.75);font-size:17px;margin-bottom:36px;max-width:520px;margin-left:auto;margin-right:auto}
-.cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
-/* ===== FOOTER ===== */
-footer{background:var(--dark);color:rgba(255,255,255,.55);text-align:center;padding:24px 28px;font-size:12.5px}
-footer a{color:rgba(255,255,255,.75);text-decoration:none;transition:color .2s}
-footer a:hover{color:#fff}
-/* ===== FLOATING CTA ===== */
-.floating-cta{position:fixed;bottom:24px;right:24px;z-index:150;background:var(--accent);color:#fff;padding:13px 22px;border-radius:50px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(222,110,48,.48);display:flex;align-items:center;gap:8px;transition:transform .25s,box-shadow .25s,opacity .3s;animation:ctapulse 2.5s infinite}
-@keyframes ctapulse{0%,100%{box-shadow:0 8px 24px rgba(222,110,48,.48)}50%{box-shadow:0 8px 36px rgba(222,110,48,.72)}}
-.floating-cta:hover{transform:translateY(-3px) scale(1.03);animation:none;box-shadow:0 12px 36px rgba(222,110,48,.62)}
-/* ===== AOS ===== */
-[data-aos]{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
-[data-aos].aos-animate{opacity:1;transform:none}
-/* ===== RESPONSIVE ===== */
-@media(max-width:1100px){.nav-link{font-size:12px;padding:5px 9px}}
-@media(max-width:900px){
-  .nav-links{display:none}
-  .nav-cta{display:none}
-  .nav-hamburger{display:flex}
-}
-@media(max-width:1024px){
-  .hero-inner{grid-template-columns:1fr;gap:28px}
-  .hero-widget{margin-left: -30px}
-  .what-is-grid{grid-template-columns:1fr;gap:28px}
-  .why-grid{grid-template-columns:1fr;gap:32px}
-  .who-grid{grid-template-columns:repeat(2,1fr)}
-  .stats-inner{grid-template-columns:repeat(3,1fr);gap:0}
-  .stat-item:nth-child(3)::after{display:none}
-  .stat-item:nth-child(4),.stat-item:nth-child(5){border-top:1px solid rgba(255,255,255,.1);margin-top:12px;padding-top:20px}
-  .integrations-grid{grid-template-columns:repeat(3,1fr)}
-  .feature-row{gap:36px}
-  .pf-grid{grid-template-columns:repeat(2,1fr)}
-  .modern-cta-inner{grid-template-columns:1fr;gap:24px}
-  .modern-cta-img{max-width:420px;margin:0 auto}
-}
-@media(max-width:860px){
-  section{padding:56px 0}
-  .section-inner{padding:0 20px}
-  .feature-row{grid-template-columns:1fr;gap:20px;padding:44px 0}
-  .feature-row.reverse .feat-text{order:1}
-  .feature-row.reverse .feat-visual{order:2}
-  .feature-row.alt-bg{margin:0;padding:44px 0}
-  .feat-badge{display:none}
-  .testimonials-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:768px){
-  section{padding:40px 0}
-  .nav-inner{height:56px}
-  .section-title{font-size:clamp(20px,5vw,28px)}
-  .hero{padding:32px 16px 0}
-  .integrations-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-  .pf-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-  .who-grid{grid-template-columns:1fr}
-}
-@media(max-width:650px){
-  html{font-size:14.5px;scroll-padding-top:56px}
-  section{padding:32px 0}
-  .announce-bar{font-size:11px;padding:6px 12px}
-  .nav-inner{height:52px;padding:0 14px}
-  .nav-logo img{height:24px}
-  .section-inner{padding:0 14px}
-  .section-head{margin-bottom:18px}
-  .section-title{font-size:clamp(18px,5.5vw,24px);margin-bottom:10px}
-  .section-sub{font-size:14px}
-  .hero{padding:24px 14px 0}
-  .hero-inner{gap:14px}
-  .hero h1{font-size:clamp(22px,6.5vw,30px);line-height:1.2}
-  .hero-sub{font-size:13.5px;line-height:1.5}
-  .hero-actions{flex-direction:column;gap:7px}
-  .hero-actions .btn-hero,.hero-actions .btn-hero-outline,.hero-actions .btn-ai{width:100%;justify-content:center;font-size:13px;padding:10px 16px;border-radius:8px}
-  .who-grid{grid-template-columns:1fr;gap:16px}
-  .testimonials-grid{grid-template-columns:1fr}
-  .integrations-grid{grid-template-columns:repeat(2,1fr);gap:8px}
-  .pf-grid{grid-template-columns:repeat(2,1fr);gap:8px}
-  .pf-card{padding:12px 8px;font-size:12px;gap:8px}
-  .stats-inner{grid-template-columns:repeat(2,1fr);gap:4px}
-  .stat-item:nth-child(2)::after{display:none}
-  .stat-item:nth-child(4),.stat-item:nth-child(5){border-top:1px solid rgba(255,255,255,.08);padding-top:12px;margin-top:4px}
-  .stat-item:nth-child(3){border-top:1px solid rgba(255,255,255,.08);padding-top:12px;margin-top:4px}
-  .stat-item:last-child{grid-column:1/-1}
-  .stat-text{font-size:13px}
-  .stat-label{font-size:11px}
-  .cta-buttons{flex-direction:column;align-items:stretch;gap:10px}
-  .cta-buttons .btn-hero,.cta-buttons .btn-hero-outline,.cta-buttons .btn-ai{width:100%;justify-content:center;font-size:13px;padding:10px 16px}
-  .floating-cta{bottom:10px;right:10px;padding:8px 10px;font-size:11px;gap:5px}
-  .floating-cta:hover{transform:translateY(-2px) scale(1.02)}
-  .vidya-strip{padding:28px 14px}
-  .vidya-three{grid-template-columns:1fr;gap:14px}
-  .roi-section{padding:32px 14px}
-  .contact-fabs{left:8px;bottom:10px;gap:6px}
-  .fab-btn{padding:10px;min-width:44px;max-width:44px}
-  footer{padding:18px 14px;font-size:11.5px}
-}
-@media(max-width:380px){
-  html{font-size:13.5px}
-  section{padding:20px 0}
-  .section-inner{padding:0 10px}
-  .section-title{font-size:clamp(16px,6.5vw,20px);margin-bottom:8px}
-  .hero h1{font-size:clamp(18px,7.5vw,24px)}
-  .btn-hero,.btn-hero-outline,.btn-ai,.btn-primary{font-size:13px;padding:10px 12px;min-height:44px}
-  .form-group input,.form-group select{font-size:16px;padding:11px 11px}
-  .nav-inner{padding:0 10px}
-  .contact-fabs{left:4px;bottom:6px}
-  .fab-btn{padding:8px;min-width:36px;max-width:36px;min-height:36px}
-  .fab-icon{width:18px;height:18px}
-  .floating-cta{bottom:6px;right:6px;padding:6px 8px;font-size:9px}
-  footer{padding:12px 10px;font-size:9px}
-}
-@media(max-width:480px){
-  html{font-size:14px}
-  section{padding:24px 0}
-  body{-webkit-user-select:text}
-  .btn-hero,.btn-hero-outline,.btn-ai,.btn-primary,.form-submit{min-height:48px;font-size:14px;padding:11px 16px}
-  .form-group input,.form-group select{min-height:48px;font-size:16px;padding:12px 13px}
-  .faq-question{min-height:52px;padding:16px 0}
-  .announce-bar{font-size:10px;padding:5px 10px}
-  .nav-inner{height:48px;padding:0 12px;gap:0}
-  .nav-logo img{height:22px}
-  .nav-hamburger{width:32px;height:32px;padding:6px}
-  .nav-hamburger span{height:1.2px;width:18px}
-  .mobile-menu-inner{padding:12px 12px 40px}
-  .mobile-menu-link{padding:10px 12px;font-size:13px}
-  .section-inner{padding:0 12px}
-  .section-head{margin-bottom:16px}
-  .section-title{font-size:clamp(16px,6vw,22px)}
-  .section-sub{font-size:13px;max-width:100%}
-  .hero{padding:20px 12px 0}
-  .hero-inner{gap:12px}
-  .hero h1{font-size:clamp(20px,7vw,26px);line-height:1.1}
-  .hero-sub{font-size:13px;line-height:1.4}
-  .hero-actions{gap:6px}
-  .hero-actions .btn-hero,.hero-actions .btn-hero-outline,.hero-actions .btn-ai{font-size:12px;padding:9px 14px;border-radius:6px}
-  .integrations-grid{grid-template-columns:1fr;gap:8px}
-  .pf-grid{grid-template-columns:1fr}
-  .pf-card{padding:10px 8px;flex-direction:column;text-align:center}
-  .pf-icon{width:32px;height:32px;margin:0 auto 6px}
-  .stats-inner{grid-template-columns:1fr;gap:2px}
-  .stat-item:nth-child(n)::after{display:none !important}
-  .stat-item{border-top:none;padding-top:14px;margin-top:14px}
-  .stat-item:first-child{padding-top:0;margin-top:0;border-top:none !important}
-  .row-divider{height:1px;background:rgba(255,255,255,.08);margin:14px -12px 0}
-  .cta-buttons{gap:8px}
-  .floating-cta{bottom:8px;right:8px;padding:7px 8px;font-size:10px}
-  .vidya-strip{padding:24px 12px;gap:12px}
-  .vidya-three{gap:10px}
-  .roi-section{padding:24px 12px}
-  .contact-fabs{left:6px;bottom:8px;gap:6px}
-  .fab-btn{padding:9px;min-width:40px;max-width:40px;min-height:40px;font-size:12px}
-  .fab-icon{width:22px;height:22px}
-  footer{padding:14px 12px;gap:6px;font-size:10px}
-  .form-group input:focus,.form-group select:focus{outline:2px solid var(--brand);outline-offset:2px}
-}
-@media(max-height:600px){
-  .contact-fabs{bottom:10px}
-  .floating-cta{bottom:12px}
-}
-@media(hover:none) and (pointer:coarse){
-  .btn-hero:hover,.btn-hero-outline:hover,.btn-ai:hover,.btn-primary:hover{transform:translateY(0)}
-  .fab-btn:hover{gap:0;padding:13px;max-width:50px;transform:none}
-  .fab-btn:hover .fab-label{opacity:0;max-width:0}
-}
-@media(orientation:landscape) and (max-height:500px){
-  section{padding:16px 0}
-  .hero{padding:12px 12px 0}
-  .contact-fabs{bottom:6px}
-  .floating-cta{bottom:6px;font-size:10px}
-}
-</style>
-</head>
-<body>
-<!-- ANNOUNCEMENT BAR -->
-<div class="announce-bar">
-  <span>✦ Now with <strong>VidyaGPT AI</strong> — India's First Institute-Trained Generative AI for Admissions &nbsp;·&nbsp; Trusted by <strong>500+ Education Brands</strong> &nbsp;·&nbsp;</span>
-  <a href="#">Book a Demo →</a>
-</div>
-<!-- NAVBAR -->
-<nav class="nav" id="mainNav">
-  <div class="nav-inner">
-    <a class="nav-logo" href="https://www.extraaedge.com" aria-label="ExtraaEdge">
-      <img src="https://www.extraaedge.com/wp-content/themes/custom_theme/assets/images/inner-logo.svg" alt="ExtraaEdge"
-           onerror="this.style.display='none';document.querySelector('.nav-logo-text').style.display='block'">
-      <span class="nav-logo-text">ExtraaEdge</span>
-    </a>
-    <div class="nav-links" id="navLinks">
-      <div class="nav-pill">
-        <a href="#what-is-crm" class="nav-link">What is CRM</a>
-        <a href="#features" class="nav-link">Features</a>
-        <a href="#vidya-ai" class="nav-link ai-link">✦ Vidya AI</a>
-        <a href="#why-extraaedge" class="nav-link">Why Us</a>
-        <a href="#who-is-it-for" class="nav-link">Who It's For</a>
-        <a href="#integrations" class="nav-link">Integrations</a>
-        <a href="#faqs" class="nav-link">FAQs</a>
-      </div>
-    </div>
-    <div class="nav-cta">
-      <a href="#" class="btn-primary">📅 Book a Demo</a>
-    </div>
-    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<!-- MOBILE DRAWER -->
-<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-  <div class="mobile-menu-inner">
-    <a href="#what-is-crm" class="m-link" onclick="closeMenu()"><span class="m-link-icon">📖</span>What is CRM</a>
-    <a href="#features" class="m-link" onclick="closeMenu()"><span class="m-link-icon">⚡</span>Features</a>
-    <a href="#vidya-ai" class="m-link" onclick="closeMenu()"><span class="m-link-icon">🤖</span>Vidya AI</a>
-    <a href="#why-extraaedge" class="m-link" onclick="closeMenu()"><span class="m-link-icon">🏆</span>Why ExtraaEdge</a>
-    <a href="#who-is-it-for" class="m-link" onclick="closeMenu()"><span class="m-link-icon">🎓</span>Who It's For</a>
-    <a href="#integrations" class="m-link" onclick="closeMenu()"><span class="m-link-icon">🔗</span>Integrations</a>
-    <a href="#faqs" class="m-link" onclick="closeMenu()"><span class="m-link-icon">❓</span>FAQs</a>
-    <div class="mobile-sep"></div>
-    <a href="#" class="m-cta" onclick="closeMenu()">📅 Book a Demo Now</a>
-  </div>
-</div>
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-badge"><span class="star">★</span> India's No-1 Rated AI-Powered Admissions CRM 2026</div>
-      <div class="hero-ai-tag"><span class="ai-pulse"></span> Now powered by Generative AI — VidyaGPT</div>
-      <h1>India's #1<br><em>AI-Powered</em><br>Admissions CRM</h1>
-      <p class="hero-sub">Trusted by <strong>500+ educational brands</strong> across India — simplify inquiries with AI, supercharge conversions, and drive enrollment growth with intelligent automation.</p>
-      <div class="hero-actions">
-        <a href="#" class="btn-hero">📅 Book a Demo Now</a>
-        <a href="#vidya-ai" class="btn-ai">✦ Explore Vidya AI</a>
-        <a href="#features" class="btn-hero-outline">Explore Features</a>
-      </div>
-      <div class="hero-trust">
-        <div class="trust-item"><div class="trust-dot"></div><strong>500+</strong>&nbsp;Institutes</div>
-        <div class="trust-item"><div class="trust-dot"></div><strong>4.8★</strong>&nbsp;Rating</div>
-        <div class="trust-item"><div class="trust-dot"></div><strong>VidyaGPT</strong>&nbsp;AI Included</div>
-        <div class="trust-item"><div class="trust-dot"></div><strong>24 hr</strong>&nbsp;Support</div>
-      </div>
-    </div>
-    <div class="hero-widget">
-      <div class="form-wrapper">
-        </script>
-        <script src="https://eeconfigstaticfiles.blob.core.windows.net/staticfiles/growth/ee-form-widget/form-4/widget.js"></script>
-        <div id="ee-form-4"></div>
-      </div>
-    </div>
-  </div>
-  <svg class="hero-wave" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0 80L1440 80L1440 40C1200 80 960 0 720 20C480 40 240 80 0 40Z" fill="#f4f6fb"/>
-  </svg>
-</section>
-<!-- LOGOS -->
-<div class="logos-section">
-  <p class="logos-title">Trusted by 500+ Leading Educational Institutions Across India</p>
-  <div class="marquee-wrapper">
-    <div class="marquee-track" id="marquee-track"></div>
-  </div>
-</div>
-<!-- STATS -->
-<div class="stats-bar">
-  <div class="stats-inner">
-    <div class="stat-item" data-aos><div class="stat-num">500<span>+</span></div><div class="stat-label">Education Brands</div></div>
-    <div class="stat-item" data-aos><div class="stat-num">28<span>K+</span></div><div class="stat-label">Empowered Counselors</div></div>
-    <div class="stat-item" data-aos><div class="stat-num">44<span>M+</span></div><div class="stat-label">Calls Made via CRM</div></div>
-    <div class="stat-item" data-aos><div class="stat-num">28<span>M+</span></div><div class="stat-label">WhatsApp Chats</div></div>
-    <div class="stat-item" data-aos><div class="stat-num">1.1<span>M+</span></div><div class="stat-label">Application Forms</div></div>
-  </div>
-</div>
-<!-- WHAT IS CRM -->
-<section class="what-is" id="what-is-crm">
-  <div class="section-inner">
-    <div class="what-is-grid">
-      <div class="what-is-content" data-aos>
-        <div class="section-tag">What Is It?</div>
-        <h2 class="section-title">What is an AI-Powered<br>Admissions CRM Software?</h2>
-        <p>An <strong>AI-Powered Admissions CRM</strong> is a specialized platform built to help Indian educational institutions — colleges, universities, coaching centres, and vocational institutes — capture, nurture, and convert student inquiries into enrollments using <strong>generative AI and intelligent automation</strong>.</p>
-        <p>Unlike generic CRMs, ExtraaEdge is <strong>purpose-built for the education admissions lifecycle</strong> with AI at its core: from the moment a student first inquires to final enrollment, our platform uses machine learning to prioritize, personalize, and automate — so your team converts more with less effort.</p>
-        <div class="stat-highlight">
-          <p>📊 India's higher education enrolment has grown by <strong>26.5%</strong> over the last decade — reaching <strong>43.3 million students</strong>. Managing admissions without AI-powered automation is no longer viable.</p>
-        </div>
-      </div>
-      <div class="what-is-visual" data-aos>
-        <div class="lifecycle-steps">
-          <div class="lifecycle-step">
-            <div class="step-icon">📥</div>
-            <div class="step-text"><h4>Lead Capture</h4><p>Google Ads, Facebook, IVR, Walk-ins, Shiksha, Collegedunia</p></div>
-          </div>
-          <div class="lifecycle-step">
-            <div class="step-icon ai-step">🤖</div>
-            <div class="step-text"><h4>VidyaGPT AI Engagement <span class="ai-indicator">✦ AI</span></h4><p>24/7 conversational AI answers queries instantly, qualifies leads automatically</p></div>
-          </div>
-          <div class="lifecycle-step">
-            <div class="step-icon ai-step">🎯</div>
-            <div class="step-text"><h4>AI Lead Scoring <span class="ai-indicator">✦ AI</span></h4><p>Machine learning prioritizes high-intent leads for counselors</p></div>
-          </div>
-          <div class="lifecycle-step">
-            <div class="step-icon">📲</div>
-            <div class="step-text"><h4>Multi-Channel Nurturing</h4><p>WhatsApp, SMS, Email, Click-to-Call from one platform</p></div>
-          </div>
-          <div class="lifecycle-step">
-            <div class="step-icon">📋</div>
-            <div class="step-text"><h4>Application Management</h4><p>Digital forms, document upload, real-time status tracking</p></div>
-          </div>
-          <div class="lifecycle-step">
-            <div class="step-icon">🎓</div>
-            <div class="step-text"><h4>Enrollment & Joining</h4><p>Fee collection, offer letters, seat confirmation</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- VIDYA AI SECTION -->
-<section class="vidya-strip" id="vidya-ai">
-  <div class="vidya-strip-inner">
-    <div class="vidya-strip-text" data-aos>
-      <div class="section-tag">Vidya AI — Generative AI Suite</div>
-      <h2>Three AI Products.<br>One Intelligent Platform.</h2>
-      <p>ExtraaEdge's Vidya AI is India's first generative AI suite built exclusively for education admissions. Three purpose-built modules that work together to capture, prioritize, and convert more students — without scaling your headcount.</p>
-      <div class="vidya-three">
-        <div class="vidya-card">
-          <div class="vidya-card-icon">💬</div>
-          <h4>VidyaGPT</h4>
-          <p>24/7 AI counselor — answers queries, handles objections, books appointments</p>
-          <div class="vidya-stat-pill">50% Better Conversion</div>
-        </div>
-        <div class="vidya-card">
-          <div class="vidya-card-icon">🎯</div>
-          <h4>VidyaPulse</h4>
-          <p>AI surfaces high-intent students and recommends next best action for counselors</p>
-          <div class="vidya-stat-pill">2X Counselor Output</div>
-        </div>
-        <div class="vidya-card">
-          <div class="vidya-card-icon">⚡</div>
-          <h4>VidyaAgent</h4>
-          <p>Workflows, follow-ups, and critical admissions processes run on full autopilot</p>
-          <div class="vidya-stat-pill">60% Less Admin Time</div>
-        </div>
-      </div>
-      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
-        <a href="#" class="btn-ai">✦ Get VidyaGPT Demo</a>
-        <a href="https://getvidya.ai/" target="_blank" rel="noopener" class="btn-ghost" style="border-color:rgba(222,110,48,.4);color:#f5a96e">Learn More →</a>
-      </div>
-    </div>
-    <div data-aos>
-      <div class="vidya-metrics">
-        <div class="vm-card"><div class="vm-num">50<span>%</span></div><div class="vm-label">Better inquiry-to-enrollment conversion with AI</div></div>
-        <div class="vm-card"><div class="vm-num">24<span>/7</span></div><div class="vm-label">Always-on AI availability — no missed inquiries</div></div>
-        <div class="vm-card"><div class="vm-num">&lt;3<span>s</span></div><div class="vm-label">Average AI response time to student queries</div></div>
-        <div class="vm-card"><div class="vm-num">80<span>%</span></div><div class="vm-label">Routine queries resolved by AI without human help</div></div>
-        <div class="vm-card" style="grid-column:1/-1"><div class="vm-num">12<span>+</span></div><div class="vm-label">Indian languages supported by VidyaGPT for regional student engagement</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- FEATURES -->
-<section class="features" id="features">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">Key Features</div>
-      <h2 class="section-title">Everything You Need to<br>Maximize Admissions with AI</h2>
-      <p class="section-sub">8 powerful modules — now supercharged with generative AI — designed exclusively for Indian educational institutions.</p>
-    </div>
-    <div class="features-list">
-      <div class="feature-row" data-aos>
-        <div class="feat-text">
-          <div class="feat-num">01</div>
-          <h3>Centralized AI-Powered Lead Management</h3>
-          <p class="feat-desc">Bring all leads from every marketing channel into one intelligent hub. AI automatically filters junk, prevents duplicates, and assigns leads to the right counselor — giving your team zero lead leakage and maximum productivity from day one.</p>
-          <ul class="feat-bullets">
-            <li>AI-driven junk lead filtering before they enter the system</li>
-            <li>Intelligent deduplication with ML-based matching</li>
-            <li>Automatic lead assignment based on AI-predicted counselor fit</li>
-            <li>Methodical source tracking across all digital and offline touchpoints</li>
-          </ul>
-          <a href="#" class="feat-link">Explore Lead Management →</a>
-          <br><span class="feature-tag">admissions crm software</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/12/Centralized-Lead-Management.webp" alt="Centralized Lead Management" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot green"></span>Zero Lead Leakage</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>All Channels — One Dashboard</div>
-        </div>
-      </div>
-      <div class="feature-row reverse alt-bg" data-aos>
-        <div class="feat-text">
-          <div class="feat-num">02</div>
-          <h3>Strategic Multi-Channel Lead Nurturing</h3>
-          <p class="feat-desc">Connect with prospects via calls, SMS, email, video calls, and WhatsApp — all from one platform. AI-powered automation sequences keep every prospect engaged and moving through the funnel without manual effort from your counselors.</p>
-          <ul class="feat-bullets">
-            <li>Inbuilt Click-to-Call with AI call transcription and analysis</li>
-            <li>Bulk WhatsApp and SMS with AI-personalized messaging</li>
-            <li>Inbuilt Video Call App for personalized virtual counselling</li>
-            <li>AI marketing automation that learns what messages convert best</li>
-          </ul>
-          <a href="#" class="feat-link">Explore Lead Nurturing →</a>
-          <br><span class="feature-tag">admission management crm</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/12/Strategic-Lead-Nurturing.webp" alt="Strategic Lead Nurturing" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot green"></span>WhatsApp + SMS + Email</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>Click-to-Call Built-in</div>
-        </div>
-      </div>
-      <div class="feature-row" data-aos>
-        <div class="feat-text">
-          <div class="feat-num ai-num">03</div>
-          <h3>Intelligent AI Lead Scoring ✦</h3>
-          <p class="feat-desc">Not all leads are equal. ExtraaEdge's AI-driven lead scoring model — trained exclusively on education admission data — ranks every inquiry based on intent signals, engagement history, and behavioral patterns so counselors always know who to call first.</p>
-          <ul class="feat-bullets ai-bullets">
-            <li>AI scoring model trained on millions of education admission interactions</li>
-            <li>Real-time score updates as leads engage with emails, WhatsApp, and calls</li>
-            <li>Counselor dashboards surface priority leads automatically</li>
-            <li>Custom AI scoring rules per program, campus, or intake batch</li>
-          </ul>
-          <a href="#" class="feat-link">See Smart AI Scoring →</a>
-          <br><span class="feature-tag ai-tag">✦ AI-Powered</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap ai-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/08/Intelligent-Lead-Scores-1.webp" alt="Intelligent Lead Scoring" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot purple"></span>AI Priority Scores</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>2X Conversion Boost</div>
-        </div>
-      </div>
-      <div class="feature-row reverse alt-bg" data-aos>
-        <div class="feat-text">
-          <div class="feat-num">04</div>
-          <h3>Dynamic Reporting & Analytics Dashboard</h3>
-          <p class="feat-desc">150+ pre-built reports give you complete visibility into ROI by ad channel, counselor productivity, conversion funnels, and enrollment trends — all in real-time. AI-powered insights flag anomalies and recommend corrective actions proactively.</p>
-          <ul class="feat-bullets">
-            <li>150+ pre-built reports — zero setup, available from day one</li>
-            <li>AI-driven ROI attribution per campaign, channel, and lead publisher</li>
-            <li>Counselor performance tracking with predictive conversion metrics</li>
-            <li>Enrollment funnel analytics with AI-identified drop-off points</li>
-          </ul>
-          <a href="#" class="feat-link">Explore Reports & Analytics →</a>
-          <br><span class="feature-tag">crm software for education</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/12/Dynamic-Reporting-Dashboard.webp" alt="Dynamic Reporting Dashboard" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot green"></span>150+ Reports, Zero Setup</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>Real-Time AI Analytics</div>
-        </div>
-      </div>
-      <div class="feature-row" data-aos>
-        <div class="feat-text">
-          <div class="feat-num ai-num">05</div>
-          <h3>Advanced AI Marketing Automation ✦</h3>
-          <p class="feat-desc">Stop spending hours on repetitive follow-ups. AI-driven drip campaigns, intelligent rule-based triggers, and bulk WhatsApp sequences run on autopilot — with the AI learning which message variants drive the highest enrollment conversions for your specific institution.</p>
-          <ul class="feat-bullets ai-bullets">
-            <li>AI-optimized drip email and WhatsApp campaigns with dynamic personalization</li>
-            <li>Intelligent rule-based triggers fired on lead actions and AI-predicted intent</li>
-            <li>Bulk WhatsApp broadcast with AI-personalized content at scale</li>
-            <li>Generative AI copywriting for follow-up messages and reminders</li>
-          </ul>
-          <a href="#" class="feat-link">See AI Automation Workflows →</a>
-          <br><span class="feature-tag ai-tag">✦ AI-Powered</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap ai-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/08/Advanced-Marketing-Automation.webp" alt="Advanced Marketing Automation" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot purple"></span>AI Auto Follow-Up Engine</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>Drip + Bulk WhatsApp</div>
-        </div>
-      </div>
-      <div class="feature-row reverse alt-bg" data-aos>
-        <div class="feat-text">
-          <div class="feat-num">06</div>
-          <h3>Seamless Integrations</h3>
-          <p class="feat-desc">ExtraaEdge connects with every tool in the Indian education stack — from Google Ads and Facebook to IVR telephony, ERP systems, payment gateways, and lead publishers like Shiksha and Collegedunia. One unified AI-powered platform. Zero data silos.</p>
-          <ul class="feat-bullets">
-            <li>Native WhatsApp Business API — not a third-party workaround</li>
-            <li>IVR telephony integration with AI-powered call logging and transcription</li>
-            <li>Indian lead publishers: Shiksha, Collegedunia, JustDial, and more</li>
-            <li>ERP and payment gateway integration for end-to-end enrollment flow</li>
-          </ul>
-          <a href="#" class="feat-link">See All Integrations →</a>
-          <br><span class="feature-tag">crm for educational institutions</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/08/Seamless-Integrations-Final.webp" alt="Seamless Integrations" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot green"></span>WhatsApp + IVR + ERP</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>Zero Data Silos</div>
-        </div>
-      </div>
-      <div class="feature-row" data-aos>
-        <div class="feat-text">
-          <div class="feat-num ai-num">07</div>
-          <h3>VidyaGPT — India's Only Institute-Trained AI Chatbot ✦</h3>
-          <p class="feat-desc">India's only admissions AI chatbot trained on your institute's specific data — programs, fees, eligibility, hostel, scholarships, and more. VidyaGPT handles 80%+ of routine student queries 24/7, qualifies leads automatically, and hands off hot prospects to your counselors with full context.</p>
-          <ul class="feat-bullets ai-bullets">
-            <li>Generative AI trained on your institute's programs, fees, and eligibility data</li>
-            <li>Handles 80%+ of routine student queries without human intervention</li>
-            <li>Emotional intelligence — trained on 9 empathy classifiers for Gen Z students</li>
-            <li>Available on website, WhatsApp, and mobile app simultaneously</li>
-            <li>Supports 12+ Indian languages including Hindi, Tamil, Telugu, and more</li>
-          </ul>
-          <a href="#" class="feat-link">Meet VidyaGPT AI →</a>
-          <br><span class="feature-tag ai-tag">✦ Generative AI</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap ai-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2025/05/vidya-ai-feature02.webp" alt="VidyaGPT AI Chatbot" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot purple"></span>24/7 Generative AI</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>Institute-Trained AI</div>
-        </div>
-      </div>
-      <div class="feature-row reverse alt-bg" data-aos>
-        <div class="feat-text">
-          <div class="feat-num">08</div>
-          <h3>Responsive Support & Onboarding</h3>
-          <p class="feat-desc">You're never alone after go-live. Every ExtraaEdge account includes a dedicated Customer Success Manager, comprehensive AI-assisted onboarding training, and India-based support with a 24-hour ticket resolution guarantee.</p>
-          <ul class="feat-bullets">
-            <li>Dedicated CSM assigned from day one — not a shared helpdesk queue</li>
-            <li>Structured onboarding with live AI training sessions for counselors</li>
-            <li>24-hour ticket resolution SLA — guaranteed, in writing</li>
-            <li>Regular check-in calls and quarterly AI performance reviews included</li>
-          </ul>
-          <a href="#" class="feat-link">Talk to Our Team →</a>
-          <br><span class="feature-tag">best admissions software</span>
-        </div>
-        <div class="feat-visual">
-          <div class="feat-img-wrap">
-            <img src="https://www.extraaedge.com/wp-content/uploads/2024/08/Responsive-Support-and-Training02.webp" alt="Responsive Support and Training" loading="lazy">
-          </div>
-          <div class="feat-badge top-right"><span class="bdot green"></span>Dedicated CSM</div>
-          <div class="feat-badge bottom-left"><span class="bdot orange"></span>24 hr Ticket Resolution</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- EMPATHY AI SECTION -->
-<section class="empathy-section">
-  <div class="empathy-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag" style="background:rgba(222,110,48,.2);color:#f5a96e">VidyaGPT AI Architecture</div>
-      <h2 class="section-title" style="color:#fff">The AI That Actually<br>Understands Indian Students</h2>
-      <p class="section-sub" style="color:rgba(255,255,255,.58)">VidyaGPT is built on 9 emotional intelligence classifiers trained specifically for Gen Z Indian students — going far beyond any generic AI chatbot.</p>
-    </div>
-    <div class="empathy-grid">
-      <div class="empathy-classifiers" data-aos>
-        <div class="ec-card"><div class="ec-icon">💙</div><h4>Empathy & Emotional Support</h4><p>Understands anxiety, fear, and overwhelm with genuine care</p></div>
-        <div class="ec-card"><div class="ec-icon">🎯</div><h4>Career Guidance</h4><p>Future-focused career planning with industry-relevant insights</p></div>
-        <div class="ec-card"><div class="ec-icon">🌍</div><h4>Cultural Context</h4><p>12+ Indian languages, regional dialects, parent communication</p></div>
-        <div class="ec-card"><div class="ec-icon">💰</div><h4>Financial Concerns</h4><p>Fee guidance, scholarship matching, loan assistance workflows</p></div>
-        <div class="ec-card"><div class="ec-icon">📋</div><h4>Admission Guidance</h4><p>Step-by-step support, deadline tracking, document checklists</p></div>
-        <div class="ec-card"><div class="ec-icon">🏠</div><h4>Safety & Accommodation</h4><p>Hostel safety, medical facilities, verified campus info</p></div>
-        <div class="ec-card"><div class="ec-icon">🏆</div><h4>Extracurricular</h4><p>Holistic development guidance beyond academics</p></div>
-        <div class="ec-card"><div class="ec-icon">✨</div><h4>Personalized Guidance</h4><p>1:1 AI recommendations based on individual student profile</p></div>
-      </div>
-      <div class="empathy-stats" data-aos>
-        <div class="est-item"><div class="est-num">94<span>%</span></div><div class="est-text"><h4>Emotional Accuracy</h4><p>VidyaGPT correctly identifies student sentiment in 94% of interactions</p></div></div>
-        <div class="est-item"><div class="est-num">12<span>+</span></div><div class="est-text"><h4>Indian Languages</h4><p>Hindi, Tamil, Telugu, Marathi, Bengali, Kannada and more</p></div></div>
-        <div class="est-item"><div class="est-num">10<span>M+</span></div><div class="est-text"><h4>Training Scenarios</h4><p>VidyaGPT trained on 10 million+ real Indian student admission interactions</p></div></div>
-        <div class="est-item"><div class="est-num">99<span>%</span></div><div class="est-text"><h4>Application Success Rate</h4><p>Students guided by VidyaGPT complete their applications successfully</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ROI SECTION -->
-<section class="roi-section">
-  <div class="roi-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">AI ROI Calculator</div>
-      <h2 class="section-title">What VidyaGPT AI Delivers<br>in Real Rupee Terms</h2>
-      <p class="section-sub">See the tangible impact AI-powered admissions creates for a typical Indian institution with 5,000 annual inquiries.</p>
-    </div>
-    <div class="roi-table-wrap" data-aos>
-      <table class="roi-table">
-        <thead>
-          <tr>
-            <th>Metric</th>
-            <th>Without AI (Traditional)</th>
-            <th>With VidyaGPT AI</th>
-            <th>Impact</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Average Response Time</td><td class="old-val">24–48 hours</td><td class="new-val">Instant (&lt;3 seconds)</td><td class="impact-val">↑ Speed 100x</td></tr>
-          <tr><td>Inquiry Conversion Rate</td><td class="old-val">15%</td><td class="new-val">30%</td><td class="impact-val">↑ +100%</td></tr>
-          <tr><td>Annual Inquiries</td><td class="old-val">5,000</td><td class="new-val">5,000</td><td>—</td></tr>
-          <tr><td>Expected Enrollments</td><td class="old-val">750 students</td><td class="new-val">1,500 students</td><td class="impact-val">↑ +750 enrollments</td></tr>
-          <tr><td>Annual Revenue (₹1L/student)</td><td class="old-val">₹7.5 Crore</td><td class="new-val">₹15 Crore</td><td class="impact-val">↑ +₹7.5 Crore</td></tr>
-          <tr><td>Counselor Admin Time</td><td class="old-val">60% on admin</td><td class="new-val">25% on admin</td><td class="impact-val">↓ 58% less admin</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="roi-highlight" data-aos>
-      <div>
-        <h3>Net Annual Gain</h3>
-        <p>After AI implementation cost of ₹30 Lakhs</p>
-      </div>
-      <div class="roi-big">₹7.2<span> Crore</span></div>
-      <div>
-        <h3>24× ROI</h3>
-        <p>Return on AI investment in year one</p>
-      </div>
-      <a href="#" class="btn-hero" style="white-space:nowrap;background:#DE6E30">Calculate Your ROI →</a>
-    </div>
-  </div>
-</section>
-<!-- WHY EXTRAAEDGE -->
-<section class="why-section" id="why-extraaedge">
-  <div class="section-inner">
-    <div class="why-grid">
-      <div data-aos>
-        <div class="section-tag">Why ExtraaEdge</div>
-        <h2 class="section-title">Why We're India's<br>Best AI Admissions CRM</h2>
-        <p class="section-sub">Purpose-built for Indian education with generative AI at its core. ExtraaEdge wins where generic CRMs fail — in AI-first communication, India-specific workflows, and proprietary edu LLM technology.</p>
-        <div class="advantage-list">
-          <div class="advantage-item ai-advantage"><div class="adv-icon ai-icon">🤖</div><div class="adv-text"><h4>VidyaGPT — Proprietary Edu LLM</h4><p>The only admissions CRM with an institute-trained generative AI. Built on Claude, Llama & OpenAI with a proprietary education SLM layer. No other CRM has this.</p></div></div>
-          <div class="advantage-item"><div class="adv-icon">🇮🇳</div><div class="adv-text"><h4>India-First AI Platform</h4><p>Native WhatsApp Business API, IVR routing, INR fee collection, Shiksha and Collegedunia integrations — all with AI-powered automation.</p></div></div>
-          <div class="advantage-item"><div class="adv-icon">🎓</div><div class="adv-text"><h4>Education-Exclusive Design</h4><p>Built only for education — not retrofitted from a sales CRM. Every AI feature maps directly to the admissions lifecycle.</p></div></div>
-          <div class="advantage-item"><div class="adv-icon">🏆</div><div class="adv-text"><h4>Dedicated Customer Success</h4><p>Assigned CSM for every account, India-based support team, 24-hour resolution guarantee.</p></div></div>
-        </div>
-      </div>
-      <div data-aos>
-        <h3 style="color:rgba(255,255,255,.9);font-family:var(--font-head);font-size:17px;font-weight:800;margin-bottom:4px;">ExtraaEdge AI vs. Generic CRMs</h3>
-        <table class="why-table">
-          <thead><tr><th>✓ ExtraaEdge AI Advantage</th><th>✗ Competitor Gap</th></tr></thead>
-          <tbody>
-            <tr><td><span class="why-check">✓</span>Generative AI (VidyaGPT) built-in</td><td>Generic CRMs have no AI chatbot</td></tr>
-            <tr><td><span class="why-check">✓</span>AI lead scoring on edu data</td><td>Generic ML not trained for education</td></tr>
-            <tr><td><span class="why-check">✓</span>WhatsApp-first, IVR-integrated</td><td>Global CRMs miss Indian communication</td></tr>
-            <tr><td><span class="why-check">✓</span>12+ Indian languages via AI</td><td>English-only or basic translation</td></tr>
-            <tr><td><span class="why-check">✓</span>Dedicated CSM + 24 hr resolution</td><td>Generic support, long resolution times</td></tr>
-            <tr><td><span class="why-check">✓</span>150+ pre-built reports, no setup</td><td>Custom reports require IT/data teams</td></tr>
-          </tbody>
-        </table>
-        <div class="quote-block">
-          <p><strong>"ExtraaEdge's AI increased our admissions conversion by 2× in the first semester. VidyaGPT handles 80% of our student queries automatically — our counselors now focus only on high-intent leads."</strong></p>
-          <p class="quote-attr">— Admissions Director, Private University, Pune</p>
-        </div>
-        <div style="margin-top:28px">
-          <a href="#" class="btn-hero" style="justify-content:center;width:100%">📅 Book a Demo Now</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- WHO IS IT FOR -->
-<section class="who-section" id="who-is-it-for">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">Who Is It For</div>
-      <h2 class="section-title">AI-Powered Admissions for Every<br>Type of Educational Institution</h2>
-      <p class="section-sub">ExtraaEdge's AI scales from 500-student colleges to universities with 50,000+ applicants.</p>
-    </div>
-    <div class="who-grid">
-      <div class="who-card" data-aos><div class="who-icon">🏛️</div><h3>Private Universities</h3><p>AI-powered applicant management across UG/PG programs with centralized workflows, VidyaGPT for 24/7 query handling, and real-time AI enrollment dashboards.</p></div>
-      <div class="who-card" data-aos><div class="who-icon">🎓</div><h3>Standalone Colleges (Engg/MBA/Design)</h3><p>Automate counselor workflows with AI, reduce response time with VidyaGPT, and track every inquiry from first AI interaction to confirmed admission.</p></div>
-      <div class="who-card" data-aos><div class="who-icon">🏫</div><h3>K-12 Private Schools</h3><p>AI-assisted parent communication, inquiry-to-admission pipeline tracking, and intelligent automation for high-volume 1500+ student intake cycles.</p></div>
-      <div class="who-card" data-aos><div class="who-icon">📚</div><h3>Coaching Centres (JEE/NEET/UPSC)</h3><p>AI lead scoring, batch management, and WhatsApp automation for competitive exam coaching centres running high-volume enrollments at scale.</p></div>
-      <div class="who-card" data-aos><div class="who-icon">🔧</div><h3>Vocational / Skill Development</h3><p>AI-driven enrollment automation, fee collection, and document management for vocational training institutes with rapid admissions cycles.</p></div>
-      <div class="who-card" data-aos><div class="who-icon">🌐</div><h3>Education Consultants & Agents</h3><p>Multi-center AI lead management, publisher attribution, and AI-powered counselor productivity tracking for education consulting businesses.</p></div>
-    </div>
-    <div style="text-align:center;margin-top:48px" data-aos>
-      <a href="#" class="btn-hero">📅 Book Your AI Demo Now →</a>
-    </div>
-  </div>
-</section>
-<!-- TESTIMONIALS -->
-<section class="testimonials" id="social-proof">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">Social Proof</div>
-      <h2 class="section-title">What Education Leaders<br>Say About ExtraaEdge AI</h2>
-    </div>
-    <div class="testimonials-grid">
-      <div class="testimonial-card video-testimonial" data-aos>
-        <div class="video-thumb" onclick="openVideo('3SHgLf1GFgk',this)">
-          <img src="https://img.youtube.com/vi/3SHgLf1GFgk/0.jpg" alt="Silky Jain Marwah testimonial video">
-          <div class="play-btn"><svg viewBox="0 0 68 48" width="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div>
-        </div>
-        <div class="video-iframe-wrap" style="display:none"></div>
-        <div class="stars" style="margin-top:16px">★★★★★</div>
-        <p>"ExtraaEdge is an incredibly dynamic and trustworthy platform. Creating new AI-powered reports on our own, without relying on the developer team, has been a game-changer for us."</p>
-        <div class="reviewer">
-          <img src="https://www.extraaedge.com/wp-content/uploads/2025/01/Silky-Jain-Marwah.webp" alt="Silky Jain Marwah" class="reviewer-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div class="reviewer-avatar" style="display:none">SJ</div>
-          <div class="reviewer-info"><h4>Silky Jain Marwah</h4><p>Executive Director, Tula's Institute</p></div>
-        </div>
-      </div>
-      <div class="testimonial-card video-testimonial" data-aos>
-        <div class="video-thumb" onclick="openVideo('dWLdQ8E3FOU',this)">
-          <img src="https://img.youtube.com/vi/dWLdQ8E3FOU/0.jpg" alt="Pranay Rupani testimonial video">
-          <div class="play-btn"><svg viewBox="0 0 68 48" width="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div>
-        </div>
-        <div class="video-iframe-wrap" style="display:none"></div>
-        <div class="stars" style="margin-top:16px">★★★★★</div>
-        <p>"ExtraaEdge has been a true game-changer for us. From seamless AI-powered WhatsApp integrations to automated workflows, our entire lead journey is now streamlined and measurable."</p>
-        <div class="reviewer">
-          <img src="https://www.extraaedge.com/wp-content/uploads/2025/10/Pranay-sir-02.webp" alt="Pranay Rupani" class="reviewer-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div class="reviewer-avatar" style="display:none">PR</div>
-          <div class="reviewer-info"><h4>Pranay Rupani</h4><p>Head of Admissions & Marketing, Annapurna College</p></div>
-        </div>
-      </div>
-      <div class="testimonial-card video-testimonial" data-aos>
-        <div class="video-thumb" onclick="openVideo('PXALCMtv8Cs',this)">
-          <img src="https://img.youtube.com/vi/PXALCMtv8Cs/0.jpg" alt="K.Nirmala Devi testimonial video">
-          <div class="play-btn"><svg viewBox="0 0 68 48" width="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div>
-        </div>
-        <div class="video-iframe-wrap" style="display:none"></div>
-        <div class="stars" style="margin-top:16px">★★★★★</div>
-        <p>"ExtraaEdge platform is very user-friendly. The AI-powered automation and responsive Customer Success team resolve issues immediately. Highly recommended for any educational institution."</p>
-        <div class="reviewer">
-          <img src="https://www.extraaedge.com/wp-content/uploads/2025/01/Nirmala-Devi.webp" alt="K.Nirmala Devi" class="reviewer-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div class="reviewer-avatar" style="display:none">KN</div>
-          <div class="reviewer-info"><h4>K. Nirmala Devi</h4><p>Assistant Manager, Indian Academy Group of Institutions</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- PRODUCT FEATURES GRID -->
-<section class="product-features">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">Platform Overview</div>
-      <h2 class="section-title">Complete AI-Powered Admissions<br>Suite — Everything in One Platform</h2>
-    </div>
-    <div class="pf-grid">
-      <div class="pf-card" data-aos><div class="pf-icon">📋</div><h3><a href="https://www.extraaedge.com/products/application-management-system/?utm_source=google-ads&utm_medium=cpc&utm_campaign=admission-crm">Application Management System</a></h3><p>Manage all admissions activities in one AI-assisted place</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">⚡</div><h3>AI Marketing Automation</h3><p>AI-powered drip campaigns and bulk WhatsApp sequences that learn and optimize</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">📱</div><h3>Mobile CRM</h3><p>Access AI-powered prospect data and CRM from anywhere</p></div>
-      <div class="pf-card ai-card" data-aos><div class="pf-icon ai-icon-bg">🤖</div><h3>Vidya AI Suite ✦</h3><p>VidyaGPT + VidyaPulse + VidyaAgent — complete generative AI for admissions</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">💬</div><h3>WhatsApp API & AI Chat</h3><p>Native WhatsApp Business API with AI-powered conversation handling</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">📊</div><h3>Publisher Panel</h3><p>AI-powered publisher performance analytics and ROI measurement</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">🎥</div><h3>AI Video Counselling</h3><p>1-to-1 AI-assisted video counselling to convert remote leads to walk-ins</p></div>
-      <div class="pf-card" data-aos><div class="pf-icon">🔗</div><h3>Integrations</h3><p>Connect ExtraaEdge AI CRM with every tool in your admission tech stack</p></div>
-    </div>
-  </div>
-</section>
-<!-- MOVE TO MODERN SECTION -->
-<section class="modern-cta">
-  <div class="modern-cta-inner">
-    <div class="modern-cta-text" data-aos>
-      <div class="section-tag">Ready to Upgrade?</div>
-      <h2>Ready To Move to an AI-First Admission & Marketing Platform?</h2>
-      <p>Powerful AI-powered CRM and marketing automation that helps your admission teams increase, manage, and predict enrollments using generative AI — without scaling headcount.</p>
-      <a href="#" class="btn-hero">📅 Book a Demo Now</a>
-    </div>
-    <div class="modern-cta-img" data-aos>
-      <img src="https://www.extraaedge.com/wp-content/uploads/2023/07/Marketing-Charu-e1690787014763.png" alt="ExtraaEdge AI Admission Solution" loading="lazy">
-    </div>
-  </div>
-</section>
-<!-- INTEGRATIONS -->
-<section class="integrations" id="integrations">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">Integrations</div>
-      <h2 class="section-title">AI That Connects With Your<br>Entire Tech Ecosystem</h2>
-      <p class="section-sub">ExtraaEdge's AI-powered CRM integrates with every tool in the Indian education stack.</p>
-    </div>
-    <div class="integrations-grid" data-aos>
-      <div class="integration-badge"><div class="int-icon">💬</div><span>WhatsApp Business</span></div>
-      <div class="integration-badge"><div class="int-icon">📞</div><span>IVR / Telephony</span></div>
-      <div class="integration-badge"><div class="int-icon">🎯</div><span>Google Ads</span></div>
-      <div class="integration-badge"><div class="int-icon">📘</div><span>Facebook Ads</span></div>
-      <div class="integration-badge"><div class="int-icon">🎓</div><span>Shiksha.com</span></div>
-      <div class="integration-badge"><div class="int-icon">🏫</div><span>Collegedunia</span></div>
-      <div class="integration-badge"><div class="int-icon">💳</div><span>Payment Gateways</span></div>
-      <div class="integration-badge"><div class="int-icon">🏢</div><span>ERP Systems</span></div>
-      <div class="integration-badge"><div class="int-icon">📧</div><span>Email / SMTP</span></div>
-      <div class="integration-badge"><div class="int-icon">📱</div><span>SMS Gateway</span></div>
-      <div class="integration-badge"><div class="int-icon">📄</div><span>Digital Forms</span></div>
-      <div class="integration-badge"><div class="int-icon">📊</div><span>Google Analytics</span></div>
-    </div>
-  </div>
-</section>
-<!-- FAQS -->
-<section class="faqs" id="faqs">
-  <div class="section-inner">
-    <div class="section-head center" data-aos>
-      <div class="section-tag">FAQs</div>
-      <h2 class="section-title">Frequently Asked Questions</h2>
-    </div>
-    <div class="faq-list" data-aos>
-      <div class="faq-item">
-        <button class="faq-question">What is an AI-Powered Admissions CRM Software?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>An AI-powered admissions CRM combines traditional lead management with generative AI — like ExtraaEdge's VidyaGPT — to automate student query handling, intelligently score and prioritize leads, and run personalized nurturing sequences at scale. Unlike generic CRMs, it is built specifically for education with AI that understands the Indian student admissions journey.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">What is VidyaGPT and how is it different from other AI chatbots?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>VidyaGPT is India's only institute-trained generative AI chatbot built exclusively for education admissions. Unlike generic AI bots, it is trained on your specific institute's data — programs, fees, eligibility, hostel info — and uses 9 emotional intelligence classifiers to respond with empathy to Gen Z Indian students. It supports 12+ Indian languages and handles 80%+ of routine queries without human intervention.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">Which is the best AI-Powered Admissions CRM in India?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>ExtraaEdge is India's best AI-powered admissions CRM, trusted by 500+ educational institutions. It is the only admissions CRM with native WhatsApp integration, IVR connectivity, and a proprietary institute-trained AI chatbot (VidyaGPT) built on foundational models including Claude, Llama, and OpenAI with an education-specific SLM layer.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">How is AI Admissions CRM different from ERP?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>AI Admissions CRM manages the pre-enrollment journey — AI-powered lead capture, intelligent nurturing, application management, and conversion optimization. ERP systems manage post-enrollment processes like academics, finance, and HR. ExtraaEdge integrates with your existing ERP to create a seamless AI-driven student lifecycle platform.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">Is the AI suitable for small educational institutes?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>Yes. ExtraaEdge's AI-powered CRM is designed for institutions of all sizes — from standalone colleges with 500 students to large private universities with 50,000+ applicants. The AI scales with your admissions volume automatically, and VidyaGPT can be trained on any institution's data regardless of size.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">How quickly can ExtraaEdge AI be implemented?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>Most institutions go live with ExtraaEdge within 2–4 weeks. VidyaGPT AI training on your institute's data typically takes 1–2 weeks of the implementation period. Our dedicated onboarding team handles data migration, AI configuration, and team training — with a dedicated Customer Success Manager guiding you through every step.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question">What foundation models power VidyaGPT AI?<div class="faq-chevron">▾</div></button>
-        <div class="faq-answer"><p>VidyaGPT is built on a proprietary Education Small Language Model (Edu SLM) that sits on top of foundational models including Anthropic Claude (Constitutional AI), Meta Llama (open-source), and OpenAI. This multi-model architecture is then fine-tuned with a sentiment layer trained specifically on counselor interactions from Indian educational institutions — making it uniquely suited for Indian admissions.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- FINAL CTA -->
-<div class="final-cta">
-  <h2>Ready to 2X Your Admissions<br>with Generative AI?</h2>
-  <p>Join 500+ Indian educational institutes already growing with ExtraaEdge's AI-powered admissions platform. Book your personalised demo today — no commitment.</p>
-  <div class="cta-buttons">
-    <a href="#" class="btn-hero">📅 Book a Demo Now</a>
-    <a href="https://getvidya.ai/" target="_blank" rel="noopener" class="btn-ai">✦ Explore Vidya AI</a>
-    <a href="https://www.extraaedge.com" target="_blank" rel="noopener" class="btn-hero-outline">Learn More →</a>
-  </div>
-</div>
-<!-- FOOTER -->
-<footer>
-  <p>© 2026 ExtraaEdge Technologies Pvt. Ltd. &nbsp;|&nbsp;
-    <a href="https://www.extraaedge.com/products/education-crm/?utm_source=google-ads&utm_medium=cpc&utm_campaign=admission-crm">India's Best AI-Powered Education CRM Software</a> &nbsp;|&nbsp;
-    <a href="https://getvidya.ai/" target="_blank" rel="noopener">VidyaGPT AI</a> &nbsp;|&nbsp;
-    <a href="https://www.extraaedge.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> &nbsp;|&nbsp;
-    <a href="https://www.extraaedge.com/book-a-demo" target="_blank" rel="noopener">Book Demo</a>
-  </p>
-  <p style="margin-top:8px;font-size:12px">Trusted by 500+ educational institutions across India &nbsp;|&nbsp; AI-Powered CRM for Educational Institutions &nbsp;|&nbsp; VidyaGPT Generative AI Admissions Platform</p>
-</footer>
-<!-- FLOATING CTA -->
-<a href="#" class="floating-cta" id="floatBtn">📅 Book a Demo Now</a>
-<!-- WHATSAPP + CALL BUTTONS -->
-<div class="contact-fabs">
-  <a href="https://wa.me/918956982897" target="_blank" rel="noopener" class="fab-btn fab-wa" aria-label="Chat on WhatsApp">
-    <span class="fab-icon"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
-    <span class="fab-label">WhatsApp Us</span>
-  </a>
-  <a href="tel:918956982897" class="fab-btn fab-call" aria-label="Call Us">
-    <span class="fab-icon"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>
-    <span class="fab-label">Call Us</span>
-  </a>
-</div>
-<script>
-/* ─── ExtraaEdge Landing Page App (Namespaced) ─── */
-(function(){
-  'use strict';
-  const APP = window.ExtraEdgeLP = window.ExtraEdgeLP || {};
-  
-  // Helper function to safely get elements
-  const getEl = (id) => document.getElementById(id);
-  
-  // ─── Hamburger Menu ───
-  APP.initMenu = function(){
-    const hamburger = getEl('hamburger');
-    const mobileMenu = getEl('mobileMenu');
-    const mainNav = getEl('mainNav');
-    if(!hamburger || !mobileMenu) return;
-    
-    function openMenu(){
-      mobileMenu.classList.add('open');
-      hamburger.classList.add('open');
-      mobileMenu.setAttribute('aria-hidden','false');
-      hamburger.setAttribute('aria-expanded','true');
-      document.body.style.overflow='hidden';
-    }
-    
-    function closeMenu(){
-      mobileMenu.classList.remove('open');
-      hamburger.classList.remove('open');
-      mobileMenu.setAttribute('aria-hidden','true');
-      hamburger.setAttribute('aria-expanded','false');
-      document.body.style.overflow='';
-    }
-    
-    hamburger.addEventListener('click', () => {
-      mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
-    }, {passive: true});
-    
-    document.addEventListener('click', (e) => {
-      if(mobileMenu.classList.contains('open') && !mobileMenu.contains(e.target) && !hamburger.contains(e.target)) {
-        closeMenu();
-      }
-    }, {passive: true});
-    
-    document.addEventListener('keydown', (e) => {
-      if(e.key === 'Escape') closeMenu();
-    });
-    
-    document.querySelectorAll('.m-link').forEach(link => {
-      link.addEventListener('click', () => {
-        if(mobileMenu.classList.contains('open')) closeMenu();
-      }, {passive: true});
-    });
-    
-    let scrollTop = 0;
-    window.addEventListener('scroll', () => {
-      if(mainNav) {
-        const scrolled = window.scrollY > 10;
-        mainNav.classList.toggle('scrolled', scrolled);
-        if(scrolled && mobileMenu.classList.contains('open')) {
-          closeMenu();
-        }
-      }
-    }, {passive: true});
-  };
-  
-  // ─── Logo Marquee ───
-  APP.initMarquee = function(){
-    const track = getEl('marquee-track');
-    if(!track) return;
-    
-    const logos = [
-      ["https://www.extraaedge.com/wp-content/uploads/2024/10/Anant-National-University.png","Anant National University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/ashoka.webp","Ashoka University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2025/10/adani.webp","Adani"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/JGI-JAIN-2.webp","JAIN University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/dpu-3.webp","DPU"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/Graphic-Era-1.webp","Graphic Era"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/utranchal-university.webp","Uttaranchal University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2025/01/mit-shillong.png","MIT Shillong"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/bhartiya-vidyapith.webp","Bharati Vidyapeeth"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/himalaya.webp","Himalaya"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/isdi.webp","ISDI"],
-      ["https://www.extraaedge.com/wp-content/uploads/2025/10/techno-india-group.webp","Techno India Group"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/03/xiss-logo-final.png","XISS"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/shimla-university.webp","Shimla University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/fostima.webp","Fostima"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/amrpali.webp","Amrapali"],
-      ["https://www.extraaedge.com/wp-content/uploads/2025/10/sr-university.webp","SR University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/JIS-University-02.webp","JIS University"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/Narayna-1.webp","Narayana"],
-      ["https://www.extraaedge.com/wp-content/uploads/2024/12/hamstek.webp","Hamstech"],
-    ];
-    
-    [...logos, ...logos].forEach(([url, name]) => {
-      const div = document.createElement('div');
-      div.className = 'logo-item';
-      const img = document.createElement('img');
-      img.src = url;
-      img.alt = name;
-      img.loading = 'lazy';
-      div.appendChild(img);
-      track.appendChild(div);
-    });
-  };
-  
-  // ─── FAQ Accordion ───
-  APP.initFAQ = function(){
-    document.querySelectorAll('.faq-question').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const item = btn.closest('.faq-item');
-        const wasOpen = item.classList.contains('open');
-        document.querySelectorAll('.faq-item.open').forEach(el => {
-          el.classList.remove('open');
-          el.querySelector('.faq-question').setAttribute('aria-expanded','false');
-        });
-        if(!wasOpen) {
-          item.classList.add('open');
-          btn.setAttribute('aria-expanded','true');
-        }
-      });
-    });
-  };
-  
-  // ─── Form Validation ───
-  APP.initForm = function(){
-    const setErr = (fId, eId, show) => {
-      const f = getEl(fId), e = getEl(eId);
-      if(!f || !e) return;
-      f.classList.toggle('err', show);
-      e.classList.toggle('show', show);
-    };
-    
-    const validate = () => {
-      let ok = true;
-      const name = (getEl('f-name')?.value || '').trim();
-      if(name.length < 2) { setErr('f-name','err-name',true); ok=false; } else setErr('f-name','err-name',false);
-      
-      const desig = (getEl('f-desig')?.value || '').trim();
-      if(desig.length < 2) { setErr('f-desig','err-desig',true); ok=false; } else setErr('f-desig','err-desig',false);
-      
-      const inst = (getEl('f-inst')?.value || '').trim();
-      if(inst.length < 2) { setErr('f-inst','err-inst',true); ok=false; } else setErr('f-inst','err-inst',false);
-      
-      const phone = (getEl('f-phone')?.value || '').trim().replace(/[\s\-()]/g,'');
-      const phoneOk = /^(\+91)?[6-9]\d{9}$/.test(phone) || /^\d{10}$/.test(phone);
-      if(!phoneOk) { setErr('f-phone','err-phone',true); ok=false; } else setErr('f-phone','err-phone',false);
-      
-      const email = (getEl('f-email')?.value || '').trim();
-      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      if(!emailOk) { setErr('f-email','err-email',true); ok=false; } else setErr('f-email','err-email',false);
-      
-      const type = getEl('f-type')?.value || '';
-      if(!type) { setErr('f-type','err-type',true); ok=false; } else setErr('f-type','err-type',false);
-      
-      return ok;
-    };
-    
-    ['f-name','f-desig','f-inst','f-phone','f-email','f-type'].forEach(id => {
-      const el = getEl(id);
-      if(el) el.addEventListener('blur', validate);
-    });
-    
-    const form = getEl('demo-form');
-    if(form) {
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        if(!validate()) return;
-        const btn = getEl('form-btn');
-        if(btn) {
-          btn.disabled = true;
-          btn.textContent = '⏳ Submitting…';
-          setTimeout(() => {
-            this.style.display = 'none';
-            const s = getEl('form-success');
-            if(s) {
-              s.classList.add('show');
-              s.scrollIntoView({behavior:'smooth', block:'center'});
-            }
-          }, 1200);
-        }
-      });
-    }
-  };
-  
-  // ─── Floating CTA ───
-  APP.initFloatingCTA = function(){
-    const floatBtn = getEl('floatBtn');
-    const formCard = getEl('inquiry-form');
-    if(!floatBtn || !formCard) return;
-    
-    new IntersectionObserver(([e]) => {
-      floatBtn.style.opacity = e.isIntersecting ? '0' : '1';
-      floatBtn.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
-    }, {threshold: 0.4}).observe(formCard);
-  };
-  
-  // ─── Scroll Reveal (AOS) ───
-  APP.initScrollReveal = function(){
-    if(!('IntersectionObserver' in window)) return;
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    document.querySelectorAll('[data-aos]').forEach(el => {
-      const options = {threshold: 0.08};
-      if(reduceMotion) options.threshold = 0.5;
-      new IntersectionObserver(([e]) => {
-        if(e.isIntersecting) {
-          el.classList.add('aos-animate');
-          e.target.style.transition = reduceMotion ? 'opacity 0.2s' : 'opacity 0.6s ease, transform 0.6s ease';
-        }
-      }, options).observe(el);
-    });
-  };
-  
-  // ─── Scroll Spy ───
-  APP.initScrollSpy = function(){
-    const links = document.querySelectorAll('.nav-link[href^="#"]');
-    const sections = [];
-    links.forEach(l => {
-      const id = l.getAttribute('href');
-      const el = document.querySelector(id);
-      if(el) sections.push({el, link: l});
-    });
-    
-    let ticking = false;
-    function onScroll() {
-      if(!ticking) {
-        window.requestAnimationFrame(() => {
-          const scrollY = window.scrollY + 80;
-          let active = null;
-          sections.forEach(({el, link}) => {
-            if(el.offsetTop <= scrollY) active = link;
-          });
-          links.forEach(l => l.classList.remove('active'));
-          if(active) active.classList.add('active');
-          ticking = false;
-        });
-        ticking = true;
-      }
-    }
-    
-    window.addEventListener('scroll', onScroll, {passive: true});
-    onScroll();
-  };
-  
-  // ─── Video Modal ───
-  APP.openVideo = function(videoId, thumbEl){
-    const card = thumbEl.closest('.video-testimonial');
-    const iframeWrap = card.querySelector('.video-iframe-wrap');
-    if(!iframeWrap) return;
-    thumbEl.style.display = 'none';
-    iframeWrap.style.display = 'block';
-    iframeWrap.innerHTML = '<iframe src="https://www.youtube.com/embed/' + videoId + '?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen style="width:100%;height:100%;border:none;border-radius:10px;"></iframe>';
-  };
-  window.openVideo = APP.openVideo;
-  
-  // ─── Smooth Scroll to Sections ───
-  APP.initSmoothScroll = function(){
-    document.querySelectorAll('a[href^="#"]').forEach(link => {
-      link.addEventListener('click', function(e) {
-        const id = this.getAttribute('href');
-        if(id === '#') return;
-        const target = document.querySelector(id);
-        if(!target) return;
-        e.preventDefault();
-        const navEl = document.querySelector('.nav');
-        const navH = navEl ? navEl.offsetHeight : 60;
-        const top = target.getBoundingClientRect().top + window.scrollY - navH - 12;
-        window.scrollTo({top, behavior: 'smooth'});
-      });
-    });
-  };
-  
-  // ─── Initialize All ───
-  APP.init = function(){
-    if(document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => {
-        this.initMenu();
-        this.initMarquee();
-        this.initFAQ();
-        this.initForm();
-        this.initFloatingCTA();
-        this.initScrollReveal();
-        this.initScrollSpy();
-        this.initSmoothScroll();
-        this.optimizeMobile();
-      });
-    } else {
-      this.initMenu();
-      this.initMarquee();
-      this.initFAQ();
-      this.initForm();
-      this.initFloatingCTA();
-      this.initScrollReveal();
-      this.initScrollSpy();
-      this.initSmoothScroll();
-      this.optimizeMobile();
-    }
-  };
-  
-  // ─── Mobile Optimizations ───
-  APP.optimizeMobile = function(){
-    if(!('ontouchstart' in window)) return;
-    document.addEventListener('touchstart', function(){}, {passive: true});
-    document.addEventListener('touchend', function(){}, {passive: true});
-    document.addEventListener('touchmove', function(){}, {passive: true});
-    document.querySelectorAll('button, a, .fab-btn, .faq-question, input, select').forEach(el => {
-      el.addEventListener('touchstart', function(){ this.style.opacity = '0.8'; }, {passive: true});
-      el.addEventListener('touchend', function(){ this.style.opacity = '1'; }, {passive: true});
-    });
-    const vh = window.innerHeight * 0.01;
-    document.documentElement.style.setProperty('--vh', vh + 'px');
-    window.addEventListener('orientationchange', () => {
-      setTimeout(() => {
-        const vh = window.innerHeight * 0.01;
-        document.documentElement.style.setProperty('--vh', vh + 'px');
-      }, 100);
-    }, {passive: true});
-    window.addEventListener('resize', () => {
-      const vh = window.innerHeight * 0.01;
-      document.documentElement.style.setProperty('--vh', vh + 'px');
-    }, {passive: true});
-  };
-  
-  // Start the app
-  APP.init();
-})();
-</script>
-</body>
-</html>
+# ExtraaEdge & Vidya AI, Master Testimonials Log
+
+> All customer testimonials written via `/testimonial-writer` skill.
+> Each entry includes: LinkedIn Post · YouTube Description · Long-Form Testimonial
+> Customer is always the champion.
+
+---
+
+## Index
+
+| # | Institution | POC | Product | Date |
+|---|---|---|---|---|
+| 1 | [Goyel Group of Institutions, Lucknow](#1-goyel-group-of-institutions-ggi-lucknow) | Dr. Alok Jain | ExtraaEdge CRM | 2026-04-07 |
+| 2 | [Acharyapuram Agri Business Management School (ABMS)](#2-acharyapuram-agri-business-management-school-abms) | Amit Kumar Sahu | ExtraaEdge CRM | 2026-04-07 |
+| 3 | [Seth Anandram Jaipuria School, Vasundhara, Ghaziabad](#3-seth-anandram-jaipuria-school-vasundhara-ghaziabad) | Sonani Prakash | ExtraaEdge CRM | 2026-04-07 |
+| 4 | [BFIT Group of Institutions, Dehradun](#4-bfit-group-of-institutions-dehradun) | Ravish Arora | ExtraaEdge CRM | 2026-04-08 |
+| 5 | [ACCMAN Institute of Management](#5-accman-institute-of-management) | Dinesh Singh CA | ExtraaEdge CRM | 2026-04-08 |
+| 6 | [IFM Fincoach](#6-ifm-fincoach) | Sukhjeev Singh Bajaj | ExtraaEdge CRM | 2026-04-08 |
+| 7 | [Nilaya Education](#7-nilaya-education) | Mrs. Gauri Kulkarni | ExtraaEdge CRM | 2026-04-08 |
+| 8 | [VRaZ Academy](#8-wraz-academy) | Ramswaroop Chaudhary | ExtraaEdge CRM | 2026-04-08 |
+| 9 | [K11 Fitness Academy](#9-k11-fitness-academy) | Sandesh Kolwankar | ExtraaEdge CRM | 2026-04-08 |
+| 10 | [Finxpert Institute, Mumbai (formerly BSE Institute)](#10-finxpert-institute-formerly-bse-institute-mumbai) | Subeer Das | ExtraaEdge CRM + VidyaGPT | 2026-04-08 |
+| 11 | [Jaipuria Group of Educational Institutions](#11-jaipuria-group-of-educational-institutions) | Hans Singh Rajput | ExtraaEdge CRM | 2026-04-08 |
+
+---
+
+---
+
+## 1. Goyel Group of Institutions (GGI), Lucknow
+
+**Customer POC:** Dr. Alok Jain, Director of Coordination & Planning
+**Institution:** Goyel Group of Institutions, Lucknow, Engineering & Management
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Atishay Jain (Senior Sales Consultant, Sales + Account Owner)
+**Video:** `/Users/apple/Desktop/GENAI/Claude/Testimonials/Goyel group Final.mp4`
+**Video URL (LinkedIn/YouTube):** _[Add before publishing]_
+**Date Written:** 2026-04-07
+
+---
+
+### OUTPUT A, LinkedIn Post
+
+---
+
+*"He picks the phone. Every time. He chats with me very informally, there's no professional distance. He was very personal. I definitely say he is an asset to ExtraaEdge."*
+- Dr. Alok Jain, Director of Coordination & Planning, Goyel Group of Institutions, Lucknow
+
+---
+
+𝐆𝐨𝐲𝐞𝐥 𝐆𝐫𝐨𝐮𝐩 𝐨𝐟 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐬 (GGI), Lucknow, multi-campus engineering and management group, large annual intake, high-volume admissions funnel. No room for missed leads.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Admissions at scale is a coordination problem. Hundreds of enquiries, multiple counselors, parallel workflows, and leadership trying to see the full picture in real time.
+
+Before ExtraaEdge, that picture was fragmented. Leads came in, but organizing them, tracking follow-ups, and getting consolidated reports was harder than it should have been.
+
+Every untracked lead is a student who chose someone else.
+
+𝐖𝐡𝐲 𝐆𝐆𝐈 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Generic CRMs don't speak education, batch cycles, counselor accountability, reporting a Director of Planning actually acts on. ExtraaEdge was built for exactly this.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+→ Admissions organized, structured pipelines, clear calling queues, direct team accountability
+→ Reaching out to leads became significantly easier, no follow-up left behind
+→ Customized reports on demand, leadership could see and act, not just guess
+→ Requirements raised. Addressed immediately. No queues, no waiting.
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐆𝐆𝐈
+
+Dr. Alok Jain didn't just buy a CRM. He invested in a system his team could trust, and a partner who shows up when it matters.
+
+Thank you, **Dr. Alok Jain**, for your trust and your generous words. And a full-circle moment for **Atishay Jain** (Senior Sales Consultant, ExtraaEdge), who didn't just close this partnership, he owns it. Dr. Jain called you an asset. We couldn't agree more.
+
+At ExtraaEdge, this is exactly why we build, not just to automate admissions, but to earn the kind of trust where a customer says *"he always picks the phone."*
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+▶️ [VIDEO URL, add before posting]
+
+*"Reaching out to leads became significantly easier. I definitely can say this has improved our admissions."*
+*"Customized reports, analysis, everything available to download. Our requirements were addressed immediately."*
+*"He picks the phone. He's an asset to ExtraaEdge."*
+- Dr. Alok Jain, GGI Lucknow
+
+\#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #HigherEducation #EngineeringCollege #CustomerSuccess #EducationIndia #StudentAdmissions #LeadManagement #CRM
+
+---
+
+### OUTPUT B, YouTube Description
+
+---
+
+What does it look like when a large engineering institution finds an admissions partner that picks up every call, and solves every problem?
+
+Dr. Alok Jain, Director of Coordination & Planning at **Goyel Group of Institutions (GGI), Lucknow**, one of Uttar Pradesh's leading multi-campus engineering and management groups, shares his firsthand experience with ExtraaEdge CRM.
+
+**In this video:**
+- How GGI organized their admissions workflow and counselor calling with ExtraaEdge
+- Why reaching out to leads became significantly easier after switching
+- How on-demand customized reports gave leadership real clarity
+- What genuine partnership looks like, and why he calls the ExtraaEdge team "an asset"
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+\#ExtraaEdge #AdmissionsCRM #EdTech #StudentAdmissions #HigherEducation #CustomerTestimonial #AdmissionsEnablement #EngineeringCollege #LucknowColleges #VidyaAI
+
+---
+
+### OUTPUT C, Long-Form Testimonial (Notion / Website)
+
+---
+
+> *"He picks the phone. He chats with me very informally, there's no professional distance. He was very personal. I definitely say he's an asset to ExtraaEdge. He always makes me happy whenever I call him."*
+>
+>, **Dr. Alok Jain**, Director of Coordination & Planning, Goyel Group of Institutions, Lucknow
+
+---
+
+**About Goyel Group of Institutions**
+
+Goyel Group of Institutions (GGI) is one of Lucknow's most established multi-campus institution groups, offering undergraduate and postgraduate programs in engineering, management, and professional disciplines. With a large annual student intake across multiple programs, GGI operates one of the most demanding admissions pipelines in the region, high volume, high stakes, zero room for dropped leads.
+
+---
+
+**The Challenge**
+
+At scale, admissions is a coordination problem as much as a conversion problem. Hundreds of student enquiries arrive through multiple channels. Counselors need clear calling workflows. Leadership needs real-time pipeline visibility. And when something slips, a missed follow-up, a gap in reporting, the cost is measured in seats left unfilled.
+
+Before ExtraaEdge, GGI's admissions operation was running on effort alone. The team worked hard, but without a system built for the rhythm of education admissions, organizing the full funnel, leads, calls, team performance, reports, was harder than it needed to be. The data existed. The clarity didn't.
+
+---
+
+**Why ExtraaEdge CRM**
+
+Dr. Alok Jain wasn't looking for just any CRM. Generic tools built for other industries couldn't map to the reality of managing admissions at a group institution, batch cycles, counselor accountability structures, or the directional reporting that a Director of Coordination needs to act on.
+
+ExtraaEdge was built from the ground up for education institutions. That fit was the deciding factor.
+
+---
+
+**The Solution in Action**
+
+Once live, the shift was concrete. Admissions workflows became organized, leads flowed into structured pipelines, counselors had defined calling queues, and team accountability became visible and trackable.
+
+Reaching out to leads became significantly easier. Follow-ups stopped falling through the cracks. Customized reports were available on demand, giving Dr. Jain's team the data to make informed decisions every admissions cycle.
+
+When GGI had requirements or ran into problems, ExtraaEdge didn't queue them, they responded immediately.
+
+---
+
+**The Impact**
+
+GGI's admissions operation is now more structured, more visible, and more confident. The team manages high-volume lead flow without losing speed or accountability. And when anything needs attention, they know a real person will answer.
+
+---
+
+**In Dr. Jain's Own Words**
+
+> *"The advantage with ExtraaEdge CRM, reaching out to leads became significantly easier. I definitely can say this has improved the admissions."*
+
+> *"Customized reports, analysis, everything is available to download. Our requirements were shared and addressed immediately."*
+
+> *"He immediately called me up to solve my problems. He picks the phone. He chats with me very informally. There is no professional distance, he was very personal. I definitely say he is an asset to ExtraaEdge."*
+
+- Dr. Alok Jain, Director of Coordination & Planning, Goyel Group of Institutions, Lucknow
+
+---
+
+**A Note on Partnership**
+
+Special recognition to **Atishay Jain**, Senior Sales Consultant at ExtraaEdge, who has owned this relationship end-to-end, from the first conversation to every support call since. As Dr. Jain said: an asset.
+
+At ExtraaEdge, we exist to help education institutions grow their admissions with clarity, speed, and confidence. Goyel Group of Institutions exemplifies the institutional leadership that makes that mission meaningful.
+
+---
+
+_Entry logged: 2026-04-07_
+
+---
+
+## 2. Acharyapuram Agri Business Management School (ABMS)
+
+**Customer POC:** Amit Kumar Sahu, Head of Outreach & Branding
+**Institution:** Acharyapuram Agri Business Management School, India's first Agribusiness MBA institution
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Aisha (Sales) · Diksha (CSM) · Prashant (Account Manager)
+**Video:** `/Users/apple/Desktop/GENAI/Claude/Testimonials/Acharyapuram Agri Business Management School (ABMS) v1.mp4`
+**Video URL (LinkedIn/YouTube):** _[Add before publishing]_
+**Date Written:** 2026-04-07
+
+---
+
+### OUTPUT A, LinkedIn Post
+
+*"We have received good numbers of admissions this year. And that itself is the testimony and endorsement of ExtraaEdge CRM, it has actually worked out in our favour."*
+- Amit Kumar Sahu, Head of Outreach & Branding, Acharyapuram Agri Business Management School
+
+---
+
+𝐀𝐜𝐡𝐚𝐫𝐲𝐚𝐩𝐮𝐫𝐚𝐦 𝐀𝐠𝐫𝐢 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐌𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐒𝐜𝐡𝐨𝐨𝐥 (ABMS), India's first agribusiness management institution. MBA in Agribusiness (NIU accredited), partnerships with AMUL, Bayer, Corteva, 100% placement guarantee. Built and mentored by industry veterans.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Managing admissions on Excel and Google Sheets feels in control, until it isn't.
+
+Calls, email, SMS, WhatsApp, all on separate platforms, no verified WhatsApp Business API. Lead insights depended entirely on what counselors manually updated. No pipeline visibility. No automation.
+
+*"We were not getting the advantage which a CRM can give. We had no proper insights regarding a particular lead, we were totally dependent on what was being updated by our counselor."*
+
+𝐖𝐡𝐲 𝐀𝐁𝐌𝐒 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+One platform that spoke education admissions, not a generic sales CRM stitched together with integrations. ExtraaEdge CRM brought everything under one roof.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+→ Lead tracking, application tracking, and payment gateway, all in one place
+→ Bulk and personalised communication via email, SMS, and WhatsApp (verified Business API), based on each lead's journey stage
+→ No delays, no inefficiencies, leads tracked, insights surfaced, outreach happens fast
+→ And for the first time: confidence. Not just in the process, in the numbers.
+
+*"There is no inefficiency or delay in getting leads through the platform, tracking them, getting insights, and reaching out. That has definitely helped us in better conversion."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐀𝐁𝐌𝐒
+
+Amit has built ABMS's outreach engine from scratch, in one of India's most underserved and highest-potential education verticals. Choosing ExtraaEdge wasn't a software call. It was a strategic one. The 2025-26 numbers proved it right.
+
+Thank you, **Amit Kumar Sahu**, for your trust and for sharing this journey so candidly.
+
+Shoutout to **Aisha** (Sales), **Diksha** (Customer Success), and **Prashant** (Account Management) at ExtraaEdge, for walking with ABMS every step of the way.
+
+At ExtraaEdge, this is exactly the kind of story we build for. Enabling admissions. One institution. One counselor. One student at a time.
+
+▶️ [VIDEO URL, add before posting]
+
+*"With ExtraaEdge CRM, all things have come into one place, and that has given me a great advantage."*
+*"No inefficiency, no delay, better conversions, and confidence."*
+*"This is the testimony and endorsement of ExtraaEdge CRM. It has worked out in our favour."*
+- Amit Kumar Sahu, ABMS
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #AgribusinessEducation #HigherEducation #StudentAdmissions #CustomerSuccess #EducationIndia #LeadManagement #CRM #MBAAdmissions
+
+---
+
+### OUTPUT B, YouTube Description
+
+What does it take to build an admissions engine for India's first agribusiness management school, from scratch, with zero room for error?
+
+Amit Kumar Sahu, Head of Outreach & Branding at **Acharyapuram Agri Business Management School (ABMS)** shares how ExtraaEdge CRM transformed their admissions operation from fragmented spreadsheets and disconnected tools into one streamlined, high-converting system.
+
+**In this video:**
+- Why Excel and Google Sheets hit a hard ceiling for admissions management
+- How running SMS, email, and WhatsApp on separate platforms was costing them conversions
+- What changed when everything came into one place with ExtraaEdge CRM
+- How ABMS achieved better conversions and a smooth admissions cycle in their very first year on the platform
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #EdTech #AgribusinessEducation #MBAAdmissions #StudentAdmissions #CustomerTestimonial #AdmissionsEnablement #HigherEducation
+
+---
+
+### OUTPUT C, Long-Form Testimonial (Notion / Website)
+
+> *"There is no inefficiency or delay in getting leads through the platform, tracking them, getting insights, and reaching out. That has definitely helped us in better conversion, and given us confidence."*
+>
+>, **Amit Kumar Sahu**, Head of Outreach & Branding, Acharyapuram Agri Business Management School
+
+---
+
+**About Acharyapuram Agri Business Management School (ABMS)**
+
+Acharyapuram Agri Business Management School is India's first institution of its kind, built, mentored, and backed by veterans and leaders of the agribusiness industry. ABMS offers an MBA in Agribusiness Management (NIU accredited) and a Post-Graduate Agro Industry Oriented Certificate Programme (PG-AIoCP), with a pedagogy rooted in vocational training and direct industry exposure. Its industry partnerships span AMUL, Bayer, Corteva, Navbharat Seeds, and more, and its promise to students is unambiguous: 100% placement guarantee with post-placement growth support.
+
+---
+
+**The Challenge**
+
+Before ExtraaEdge, the entire admissions funnel ran on Excel and Google Sheets. Lead insights were entirely dependent on what counselors manually logged. The communication stack was equally fragmented: separate platforms for SMS, email, and WhatsApp, and no verified WhatsApp Business API.
+
+*"We were not getting the advantage which a CRM can give. We had no proper insights regarding a particular lead, we were totally dependent on what was being updated by our counselor. There was no centralized tool for marketing, communication, or automation."*
+
+---
+
+**Why ExtraaEdge CRM**
+
+One platform that understood education admissions. Lead management, application tracking, integrated communication, and payment gateway in one place. The decision was straightforward.
+
+---
+
+**The Solution in Action**
+
+Lead and application tracking, including payment milestones, moved into a unified system. Communication became centralized: bulk campaigns and personalised, journey-stage-specific messaging across email, SMS, and WhatsApp (now with verified Business API), all from one platform.
+
+*"With ExtraaEdge CRM, all things have come into one place, and that has given me a great advantage. Now I can communicate in bulk or in a customised way, depending upon the journey of each potential lead."*
+
+---
+
+**The Impact**
+
+The 2025-26 session was ABMS's first full admissions cycle on ExtraaEdge, and it delivered. Good admissions numbers. Smooth process. Better conversions. Confidence. And a January session under a UGC-recognised university ready to scale.
+
+---
+
+**In Amit's Own Words**
+
+> *"This was the first academic session we did admissions using ExtraaEdge CRM, and it was quite good. We have definitely received the advantages we thought ExtraaEdge would provide."*
+
+> *"There is no inefficiency or delay in getting leads through the platform, tracking them, getting insights, and reaching out. That has definitely helped us in better conversion, and given us confidence."*
+
+> *"We have received a good number of admissions this year. And that itself is the testimony and endorsement of ExtraaEdge CRM, it has actually worked out in our favour."*
+
+- Amit Kumar Sahu, Head of Outreach & Branding, Acharyapuram Agri Business Management School
+
+---
+
+**A Note on Partnership**
+
+Special recognition to **Aisha** (Sales), **Diksha** (Customer Success), and **Prashant** (Account Management) for guiding ABMS from onboarding to outcomes.
+
+At ExtraaEdge, we exist to help education institutions grow their admissions with clarity, speed, and confidence.
+
+---
+
+_Entry logged: 2026-04-07_
+
+---
+
+## 3. Seth Anandram Jaipuria School, Vasundhara, Ghaziabad
+
+**Customer POC:** Sonani Prakash, Senior Manager Admissions & Parental Engagement Head
+**Institution:** Seth Anandram Jaipuria School, Vasundhara, Ghaziabad, K-12, CBSE + Cambridge + IEYC, #1 in Ghaziabad, 5000+ students, 80-year Jaipuria Group legacy
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Rohit (Lead CSM North) · [Sales Colleague, add name]
+**Video:** `/Users/apple/Desktop/GENAI/Claude/Testimonials/St. Anandram Jaipuria School.mp4`
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-07
+
+---
+
+### OUTPUT A, LinkedIn Post
+
+*"CRM is giving us one place for everything, the calls, the leads, the marketing, the dissemination of information. In other words, it's a one-stop shop. Everything is at a click of a button."*
+- Sonani Prakash, Senior Manager Admissions & Parental Engagement Head, Seth Anandram Jaipuria School, Vasundhara, Ghaziabad
+
+---
+
+𝐒𝐞𝐭𝐡 𝐀𝐧𝐚𝐧𝐝𝐫𝐚𝐦 𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚 𝐒𝐜𝐡𝐨𝐨𝐥, Vasundhara, Ghaziabad. 80 years of Jaipuria Group legacy. Ranked #1 in Ghaziabad by Education World India School Rankings 2025-26. 5000+ students on a single campus. CBSE, Cambridge International, and IEYC, one of NCR's most respected K-12 institutions.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Jaipuria was already ahead of the curve, an ERP in place, technology investments made. But having an ERP and having a unified admissions system are two different things.
+
+The team was working across multiple separate platforms, calls here, leads there, marketing somewhere else, and manually collating all of it. Every report was an effort. Every missed data point was a parent inquiry left incomplete.
+
+*"When we are into keeping manual data, there are a lot of things that are missed or overlooked."*
+
+𝐖𝐡𝐲 𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+A deliberate next step, not a distress call. What they needed was one platform purpose-built for education admissions, calls, leads, marketing, and parent communication in a single place. ExtraaEdge CRM was that platform.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+→ One platform for everything, leads, calls, marketing, parent communication
+→ Accurate, transparent reports at a click, no more manual compilation
+→ Notifications and real-time updates, nothing missed
+→ Team management, identify top performers, spot problems early
+→ Parent experience elevated, detailed info at every stage through one seamless channel
+
+*"Mr. Rohit has really given us immediate solutions, immediate customization as and when required. A lot of things have been made very, very smooth and user-friendly."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚
+
+Sonani Prakash and the Jaipuria team didn't wait for technology to force their hand. They saw the shift coming and moved toward it, with their team's efficiency and their parents' experience at the centre.
+
+Thank you, **Sonani Prakash**, for your trust and for sharing this journey.
+
+Shoutout to **Rohit**, Lead CSM North at ExtraaEdge, for being the partner who shows up with solutions, not just support tickets.
+
+At ExtraaEdge, we build for exactly this. A team that works comfortably converts. A parent who feels informed enrolls. That's the loop we help close.
+
+Enabling admissions. One institution. One counselor. One family at a time.
+
+▶️ [VIDEO URL, add before posting]
+
+*"We were using different platforms individually and then collating the data. Now CRM is giving us one place for everything. It's a one-stop shop."*
+*"Here, everything is at a click of a button."*
+*"If the team is comfortable working, it's obviously of great use for us."*
+- Sonani Prakash, Seth Anandram Jaipuria School, Vasundhara
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #K12Education #SchoolAdmissions #AdmissionCRM #CRM #EducationIndia #CustomerSuccess #ParentEngagement #NCRSchools #SchoolLeadership
+
+---
+
+### OUTPUT B, YouTube Description
+
+What does it look like when one of NCR's most respected K-12 schools moves from fragmented tools and manual data to a single, intelligent admissions platform?
+
+Sonani Prakash, Senior Manager Admissions & Parental Engagement Head at **Seth Anandram Jaipuria School, Vasundhara, Ghaziabad**, ranked #1 in Ghaziabad, 5000+ students, 80-year Jaipuria legacy, shares what changed when the school started working with ExtraaEdge CRM.
+
+**In this video:**
+- Why having an ERP wasn't enough, and what was still falling through the cracks
+- How working across multiple platforms created manual work and missed data
+- What changed when calls, leads, marketing, and parent communication moved into one place
+- How ExtraaEdge improved team accountability, reporting accuracy, and the parent experience
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #K12Education #SchoolAdmissions #EdTech #CustomerTestimonial #AdmissionsEnablement #GhaziabadSchools #NCRSchools
+
+---
+
+### OUTPUT C, Long-Form Testimonial (Notion / Website)
+
+> *"CRM is giving us one place for everything, the calls, the leads, the marketing, the dissemination of information. In other words, it's a one-stop shop. Here, everything is at a click of a button."*
+>
+>, **Sonani Prakash**, Senior Manager Admissions & Parental Engagement Head, Seth Anandram Jaipuria School, Vasundhara, Ghaziabad
+
+---
+
+**About Seth Anandram Jaipuria School, Vasundhara**
+
+Seth Anandram Jaipuria School, Vasundhara is part of one of India's most storied education legacies. The Jaipuria Group has been shaping education for over 80 years, beginning with the College of Commerce in Kolkata, expanding into K-12 with a campus in Kanpur (now in its 51st year), and growing to the Vasundhara, Ghaziabad campus which has completed 20 years. Today, this single campus is home to over 5,000 students, offers CBSE, Cambridge International, and IEYC curricula, and holds the distinction of being ranked #1 in Ghaziabad by Education World India School Rankings 2025-26.
+
+---
+
+**The Challenge**
+
+Jaipuria had already made the right early investments in technology, an ERP was in place. But the admissions team was still operating across multiple separate platforms, manually collating data, and spending energy on reports rather than on students and parents.
+
+*"When we are into keeping manual data, there are a lot of things that are missed or overlooked."*
+
+---
+
+**Why ExtraaEdge CRM**
+
+A progressive decision, not a distress call. Jaipuria needed a platform that could unify admissions, marketing, and parent communication, purpose-built for education. ExtraaEdge CRM was that step.
+
+---
+
+**The Solution in Action**
+
+Calls, leads, marketing, and parent communication, all in one place. Real-time reports. Notifications. Team performance visibility. And when customization was needed, Rohit (Lead CSM North) delivered immediately.
+
+*"Mr. Rohit has really given us immediate solutions, immediate customization as and when required. A lot of things have been made very, very smooth and user-friendly."*
+
+---
+
+**The Impact**
+
+Team efficiency up. Manual effort down. Parent experience transformed, detailed, accurate updates at every stage through a single channel. Leadership visibility on team performance, who's excelling, who needs support.
+
+*"If the team is comfortable working, it's obviously of great use for us."*
+
+---
+
+**In Sonani's Own Words**
+
+> *"We were using different platforms individually and then collating the data. Now CRM is giving us one place for everything. It's a one-stop shop."*
+
+> *"Here, everything is at a click of a button. We just have to be vigilant enough and do the work on time."*
+
+> *"CRM has really helped us in our day-to-day working and has given a lot of comfort. From the point of view of managing teams, we are able to identify the best things done by each person, and if anybody has a problem, it is very effective to know and then help."*
+
+- Sonani Prakash, Senior Manager Admissions & Parental Engagement Head, Seth Anandram Jaipuria School, Vasundhara
+
+---
+
+**A Note on Partnership**
+
+Special recognition to **Rohit**, Lead CSM North at ExtraaEdge, for making the transition smooth and the customization immediate.
+
+At ExtraaEdge, we exist to help education institutions run their admissions with clarity, speed, and confidence, from higher education to K-12.
+
+---
+
+_Entry logged: 2026-04-07_
+
+---
+
+## 4. BFIT Group of Institutions, Dehradun
+
+**Customer POC:** Ravish Arora, Head of Digital Marketing
+**Institution:** BFIT Group of Institutions, Dehradun — 23 years, 4 campuses, engineering, management, hotel management, medical sciences, pharmacy, nursing, law
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Rohit (Lead CSM North) · Rahul (Account Manager)
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"At one click we can generate reports that tell the whole story about our spending money, whether it's worth it or not, and whether we should improve the campaigns or not."*
+- Ravish Arora, Head of Digital Marketing, BFIT Group of Institutions, Dehradun
+
+---
+
+𝐁𝐅𝐈𝐓 𝐆𝐫𝐨𝐮𝐩 𝐨𝐟 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐬, Dehradun. 23 years of quality education. Four campuses covering engineering, management, hotel management, medical sciences, pharmacy, nursing, and law. One of Uttarakhand's most diversified multi-disciplinary education groups.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+BFIT had tried other CRMs. They knew what was missing.
+
+Different vendors for calling, email, and WhatsApp. No unified view. And no easy way to know whether marketing spend was actually converting into admissions.
+
+*"Earlier we were using different, different tools, but now at one place."*
+
+𝐖𝐡𝐲 𝐁𝐅𝐈𝐓 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+ExtraaEdge works only in education. Not retail, not real estate, just education admissions. For Ravish and the BFIT team, that depth of domain knowledge was the deciding factor. Affordability and flexible licensing sealed it.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> One standalone portal: calling, email, WhatsApp Business, all together
+-> Reports at one click: campaign performance, spend efficiency, conversion data
+-> Automation funnels built inside the portal, team trained and running independently
+-> Clear targeting: who to reach, how they converted, where to course-correct
+
+*"We are well aware about what targeted audience we should hit and what target audience we have got into the conversion ratio."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐁𝐅𝐈𝐓
+
+Ravish and the BFIT team invested the time to train their counselors properly and entered this admission season fully equipped. That patience with onboarding is now paying off.
+
+Thank you, **Ravish Arora**, for the trust and the strong words.
+
+Shoutout to **Rohit** (Lead CSM North) and **Rahul** (Account Manager) for building the kind of relationship where a customer says you solve problems in one call, every time.
+
+At ExtraaEdge, education is all we do. That focus is the difference.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"ExtraaEdge is very much focused towards the college process. In admissions, flow of applications, conversion, promotional marketing, they are ahead of many other companies."*
+*"They are just into the education system, which is the major plus point."*
+*"At one call they will solve your problems. You won't feel like you have to wait for replies."*
+- Ravish Arora, BFIT Group of Institutions, Dehradun
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #HigherEducation #EngineeringCollege #CustomerSuccess #EducationIndia #Dehradun #LeadManagement
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does it look like when a 23-year-old multi-campus institution stops juggling five tools and puts everything into one?
+
+Ravish Arora, Head of Digital Marketing at BFIT Group of Institutions, Dehradun, shares how ExtraaEdge CRM changed the way their admissions team works, tracks, and converts.
+
+**In this video:**
+- Why using separate tools for calling, email, and WhatsApp created blind spots
+- How one-click reports now tell the full story on marketing spend and conversions
+- Why ExtraaEdge's education-only focus was the deciding factor
+- What it means to have a support team that solves problems in one call
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #EdTech #HigherEducation #StudentAdmissions #CustomerTestimonial #AdmissionsEnablement #DehradunColleges
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"At one click we can generate reports that tell the whole story about our spending money, whether it's worth it or not, and whether we should improve the campaigns or not."*
+>
+> - **Ravish Arora**, Head of Digital Marketing, BFIT Group of Institutions, Dehradun
+
+---
+
+**About BFIT Group of Institutions**
+
+BFIT Group of Institutions, Dehradun, has been building student careers for 23 years. Spread across four campuses in Uttarakhand, the group covers engineering, management, hotel management, medical sciences, pharmacy, nursing, and law, running one of the region's most demanding high-volume admissions operations.
+
+**The Challenge**
+
+BFIT had used other CRMs. The problem was not a lack of technology. It was fragmentation. Calling on one platform, email on another, WhatsApp on a third. Lead data was scattered. Reports required manual effort. When the admissions team needed to know whether a campaign was working, there was no quick answer.
+
+*"Earlier we were using different, different tools, but now at one place."*
+
+**Why ExtraaEdge CRM**
+
+One reason stood out: ExtraaEdge works only in education. No other sector, no other use case. That singular focus gives the product a depth of understanding of admissions workflows that generic CRMs cannot match. Flexible licensing and strong affordability made the decision clear.
+
+**The Solution in Action**
+
+Counselors now manage the full lead lifecycle from one portal: calling, email, and WhatsApp Business all in a single place. Automated funnels handle lead nurturing. Custom reports, built to BFIT's requirements, are available at a click covering campaign performance, spend efficiency, and conversion ratios.
+
+*"We are well aware about what targeted audience we should hit and the conversion ratio. We were well aware of what we should do in terms of campaign building."*
+
+**The Impact**
+
+BFIT's admissions team enters this season with full visibility and full confidence. Reports that once took manual effort are now instant. Campaigns are informed by real data. And the team, trained and hands-on for a full season, is ready to move fast.
+
+**In Ravish's Own Words**
+
+> *"ExtraaEdge is very much focused towards the college process. In admissions, flow of applications, conversion, promotional marketing, they are ahead of many other companies."*
+
+> *"It's a standalone CRM where a counselor can nurture leads from calling to emails to WhatsApp Business messages."*
+
+> *"At one call they're going to solve your problems. You won't feel like you have to wait for replies. They are always present at your service."*
+
+- Ravish Arora, Head of Digital Marketing, BFIT Group of Institutions, Dehradun
+
+**A Note on Partnership**
+
+Special recognition to **Rohit** (Lead CSM North) and **Rahul** (Account Manager) at ExtraaEdge for the ongoing personal support that Ravish describes as always there when it counts.
+
+At ExtraaEdge, we exist to help education institutions grow their admissions with clarity, speed, and confidence.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 5. ACCMAN Institute of Management
+
+**Customer POC:** Dinesh Singh, CA, Representative, ACCMAN Institute of Management
+**Institution:** ACCMAN Institute of Management — since 2006, PGDM / MBA / BBA / BCA, 20 years in management education
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** [Not named in transcript]
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"We are totally quite positive about this, and we look forward to being associated with ExtraaEdge for the long term."*
+- Dinesh Singh, CA, ACCMAN Institute of Management
+
+---
+
+𝐀𝐂𝐂𝐌𝐀𝐍 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞 𝐨𝐟 𝐌𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 has been in management education since 2006. Nearly two decades of PGDM, MBA, BBA, and BCA programs. A serious management institution with a clear admission team of its own.
+
+𝐅𝐢𝐫𝐬𝐭 𝐘𝐞𝐚𝐫. 𝐑𝐞𝐚𝐥 𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤.
+
+ACCMAN adopted ExtraaEdge CRM for the very first time this academic year. Dinesh Singh, Chartered Accountant and institutional representative, shared what the admission team actually experienced.
+
+The verdict: very satisfactory. Initial technical issues came up early, were flagged, and resolved quickly by the ExtraaEdge team. The platform is working. The team is positive. And they are staying for the long term.
+
+*"Overall, if you ask me, we are totally quite positive about this."*
+
+First-year feedback is the most honest feedback there is. No comfort zone, no muscle memory. Just whether the product did what it promised and whether the team behind it showed up.
+
+ACCMAN's team said yes on both counts.
+
+Thank you, **Dinesh Singh**, for your trust and for sharing your first-year experience candidly.
+
+At ExtraaEdge, every onboarding is a commitment. When issues come up, we move fast. That's not a promise in the fine print. It's how the team operates.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"There were initially a few technical glitches. Those were taken care well in time by the team of ExtraaEdge."*
+*"More or less their experience is good, VERY satisfactory."*
+*"We look forward to being associated with ExtraaEdge for the long term."*
+- Dinesh Singh, CA, ACCMAN Institute of Management
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #HigherEducation #MBAAdmissions #CustomerSuccess #EducationIndia #PGDM #ManagementEducation
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does honest, first-year feedback from a management institution sound like?
+
+Dinesh Singh, Chartered Accountant and representative of ACCMAN Institute of Management, shares his admission team's experience after their very first year using ExtraaEdge CRM. No long-term relationship, no polished story. Just what they found.
+
+**In this video:**
+- What ACCMAN's admission team experienced in their first season on ExtraaEdge
+- How early technical issues were flagged and resolved quickly
+- Why the team is positive about the long-term relationship
+- What an honest first-year review looks like
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #EdTech #MBAAdmissions #PGDM #ManagementEducation #CustomerTestimonial #AdmissionsEnablement
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"We are totally quite positive about this, and we look forward to being associated with ExtraaEdge for the long term."*
+>
+> - **Dinesh Singh**, CA, ACCMAN Institute of Management
+
+---
+
+**About ACCMAN Institute of Management**
+
+ACCMAN Institute of Management has been in management education since 2006. Offering PGDM, MBA, BBA, and BCA programs, ACCMAN has nearly two decades of experience preparing students for careers in management. With a dedicated admission team and growing student intake, ACCMAN made the decision to adopt a purpose-built CRM for the first time this academic year.
+
+**The Challenge**
+
+Any institution moving to a CRM for the first time faces the same challenge: change. New processes, new tools, a team that needs to adapt mid-season. ACCMAN's first year with ExtraaEdge included early technical issues, the kind that come with any new system. What mattered was how those were handled.
+
+**Why ExtraaEdge CRM**
+
+A first-time CRM adoption requires a partner who responds. When issues came up, the ExtraaEdge team moved quickly. That responsiveness built confidence in the platform and the partnership.
+
+**The Solution in Action**
+
+The admission team got hands-on with the CRM this academic year. Glitches were raised and fixed. The team worked through the learning curve and came out the other side with a clear verdict: the experience is very satisfactory.
+
+**The Impact**
+
+First year completed. Team confident. Issues resolved fast. ACCMAN is looking at ExtraaEdge as a long-term partner, not a trial.
+
+**In Dinesh's Own Words**
+
+> *"There were initially a few technical glitches. Those were taken care well in time by the team of ExtraaEdge."*
+
+> *"More or less their experience is good, VERY satisfactory."*
+
+> *"We are totally quite positive about this, and here I would like to take this opportunity to wish all the best for their future endeavors and looking forward to be associated with ExtraaEdge for the long term."*
+
+- Dinesh Singh, CA, ACCMAN Institute of Management
+
+**A Note on Partnership**
+
+At ExtraaEdge, a smooth first year is the baseline we aim for. ACCMAN's team trusted us with their first CRM adoption. We take that seriously.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 6. IFM Fincoach
+
+**Customer POC:** Sukhjeev Singh Bajaj, CEO
+**Institution:** IFM Fincoach — hiring, training and placement of graduates/postgraduates in BFSI industry
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Rahul (Senior CSM)
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"It has proven to be a very good friend indeed, where the system has helped us in aligning, in making the right match for the profile which has been asked by the banks."*
+- Sukhjeev Singh Bajaj, CEO, IFM Fincoach
+
+---
+
+𝐈𝐅𝐌 𝐅𝐢𝐧𝐜𝐨𝐚𝐜𝐡 trains and places graduates and postgraduates in India's BFSI sector. Banks, financial companies, insurance firms. Precision hiring in a sector with zero tolerance for wrong profile matches.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+In BFSI placement, volume is not the goal. Fit is. Banks ask for specific profiles. Candidates need to match those specifications. Managing a candidate database, tracking pipeline stages, and making the right matches required a system built for precision, not just admissions volume.
+
+𝐖𝐡𝐲 𝐈𝐅𝐌 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Two years in, still going. The fundamentals worked: structured pipeline, database management, and a support team that handles issues before they become problems.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> Candidate database aligned to specific bank profile requirements
+-> Streamlined intake pipeline for BFSI placements
+-> Pipeline visibility and conversion tracking built into daily workflow
+-> Looking ahead: AI-powered features and psychometric tools to sharpen matching further
+
+*"Mr. Rahul introduced this system to us and has been a great help in extending support from backend and frontend in terms of online support, query handling, and firefighting issues."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐈𝐅𝐌
+
+Sukhjeev Singh Bajaj runs a precision placement operation in one of India's most demanding hiring sectors. Two years in, he is not just a satisfied customer. He is already thinking about what AI-powered tools can unlock next.
+
+Thank you, **Sukhjeev Singh Bajaj**, CEO of IFM Fincoach, for the trust and for pushing the platform forward.
+
+Shoutout to **Rahul** (Senior CSM, ExtraaEdge) for the consistent support that keeps this partnership running.
+
+At ExtraaEdge, great partnerships are built on one thing: doing what you said you would, every time.
+
+Enabling admissions and placements. One institution. One candidate. One right match.
+
+[VIDEO URL, add before posting]
+
+*"This tool has been very helpful in streamlining our intakes for the banks."*
+*"It has proven to be a very good friend indeed, where the system helped us in making the right match for the profile asked by the banks."*
+*"We have been using this for the past 2 years and it has proven to be a good friend indeed."*
+- Sukhjeev Singh Bajaj, CEO, IFM Fincoach
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #BFSITraining #FinanceEducation #Placements #CRM #CustomerSuccess #LeadManagement #FinancialServices
+
+---
+
+### OUTPUT B — YouTube Description
+
+What happens when a BFSI training and placement company uses an admissions CRM to match graduates to the exact profiles banks are asking for?
+
+Sukhjeev Singh Bajaj, CEO of IFM Fincoach, shares how ExtraaEdge CRM has helped his team streamline candidate pipelines, align databases to bank requirements, and deliver the right match, consistently, for two years running.
+
+**In this video:**
+- How IFM Fincoach uses ExtraaEdge for BFSI candidate placement, not just admissions
+- Why database alignment to bank profile requirements changed the way they work
+- What two years of consistent support looks like in practice
+- What Sukhjeev is looking forward to as AI features continue to evolve
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #BFSITraining #FinanceEducation #Placements #CustomerTestimonial #AdmissionsEnablement #EdTech
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"It has proven to be a very good friend indeed, where the system has helped us in aligning, in making the right match for the profile which has been asked by the banks."*
+>
+> - **Sukhjeev Singh Bajaj**, CEO, IFM Fincoach
+
+---
+
+**About IFM Fincoach**
+
+IFM Fincoach operates in a distinct corner of education: hiring, training, and placing graduates and postgraduates in India's BFSI sector. Banks, insurance companies, and financial services firms approach IFM with specific profile requirements. IFM's job is to find the right match, every time. In a sector where fit matters more than volume, precision is the only standard.
+
+**The Challenge**
+
+Managing a candidate database for BFSI placement is not a standard admissions problem. The pipeline needs to be aligned to what banks actually ask for. Profiles need to be trackable by stage, by fit, and by conversion to placement. Generic systems could not do this cleanly.
+
+**Why ExtraaEdge CRM**
+
+The structured pipeline and database management capabilities of ExtraaEdge mapped well to the IFM use case. Two years in, the system has proven its value in a non-traditional but highly demanding operational environment.
+
+**The Solution in Action**
+
+Candidate databases are now aligned to specific bank profile requirements. Intake pipelines are streamlined. Query handling and support are immediate. When IFM's team runs into issues, Rahul at ExtraaEdge handles them fast.
+
+*"Mr. Rahul introduced this system to us and has been a great help in extending support from backend and frontend in terms of online support, query handling, and firefighting issues."*
+
+**The Impact**
+
+Two years of consistent use. Better alignment between candidate profiles and bank requirements. And a CEO who is already looking ahead at what AI-powered matching and psychometric tools could unlock in the next phase.
+
+**In Sukhjeev's Own Words**
+
+> *"We have been using this for the past 2 years and it has proven to be a very good friend indeed."*
+
+> *"The system has helped us in aligning, in making the right match for the profile which has been asked by the banks."*
+
+> *"We are looking forward for more interactive systems being developed by the company to improvise existing features, where we can also help in getting interviews scheduled and bringing psychometric elements in."*
+
+- Sukhjeev Singh Bajaj, CEO, IFM Fincoach
+
+**A Note on Partnership**
+
+Special recognition to **Rahul** (Senior CSM, ExtraaEdge) for the consistent support across two years of an unconventional but high-stakes use case.
+
+At ExtraaEdge, we are built for education in all its forms. Training and placement is part of that mission.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 7. Nilaya Education
+
+**Customer POC:** Mrs. Gauri Kulkarni, Development Officer & Faculty, Indirect Tax Laws
+**Institution:** Nilaya Education — practical commerce and management education, 18+ years
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Jayashri (CSM) · Ravi (Account Manager) · Akash (BI & Analytics)
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"Overall lead management and follow-up system has become very productive and efficient, and the resources are being used in an optimum manner."*
+- Mrs. Gauri Kulkarni, Development Officer & Faculty, Indirect Tax Laws, Nilaya Education
+
+---
+
+𝐍𝐢𝐥𝐚𝐲𝐚 𝐄𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 has been in practical commerce and management education for 18+ years. Post-lockdown, they made a deliberate move: upgrade the admissions operation to match the quality of their education.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Before ExtraaEdge, managing inquiries, follow-ups, and lead assignments was manual and fragmented. With new counselors joining each season, Nilaya needed a system that was easy to learn, reliable to use, and built for high-volume lead management.
+
+𝐖𝐡𝐲 𝐍𝐢𝐥𝐚𝐲𝐚 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Good onboarding matters as much as good product. ExtraaEdge's training process helped even new counselors adapt quickly. The lead tracking, reminder system, and assignment workflows handled the rest.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> New trainees adapting quickly thanks to structured onboarding and clear training
+-> Inquiries and follow-ups managed properly, nothing slipping through
+-> Lead tracking, reminders, and assignment working efficiently across the team
+-> Resources used optimally, every counselor focused on the right leads at the right time
+
+*"The best team gives great support, technological updates on a timely basis, and easy management of leads."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐍𝐢𝐥𝐚𝐲𝐚
+
+Mrs. Gauri Kulkarni speaks for an institution that took a post-lockdown moment to make a lasting operational upgrade. 18 years in education, still investing in getting the fundamentals right.
+
+Thank you, **Mrs. Gauri Kulkarni**, for your warm words and your trust.
+
+Shoutout to **Jayashri** (CSM), **Ravi** (Account Manager), and **Akash** (BI & Analytics) at ExtraaEdge. Nilaya called you out by name. That says everything.
+
+At ExtraaEdge, a responsive team is not a differentiator. It's the baseline.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"Inquiries and follow-ups are being managed very properly. Lead tracking is good. Reminders about follow-ups are good and lead assignment system is really nice."*
+*"Overall lead management and follow-up system has become very productive and efficient."*
+*"These guys are really very responsive and solve all of our doubts on a timely basis."*
+- Mrs. Gauri Kulkarni, Nilaya Education
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #CommerceEducation #CustomerSuccess #EducationIndia #LeadManagement #StudentAdmissions
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does it look like when an 18-year-old commerce and management education institution finally builds a proper admissions system post-lockdown?
+
+Mrs. Gauri Kulkarni, Development Officer and Faculty at Nilaya Education, shares how ExtraaEdge CRM changed the way their team manages inquiries, follow-ups, and lead assignments, and why even new trainees were able to adapt quickly.
+
+**In this video:**
+- Why manual and fragmented lead management was holding Nilaya back
+- How the ExtraaEdge onboarding and training process made adoption easy
+- What changed for the admissions team: tracking, reminders, and assignments
+- Why Gauri personally thanks three ExtraaEdge team members by name
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #CommerceEducation #EdTech #StudentAdmissions #CustomerTestimonial #AdmissionsEnablement
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"Overall lead management and follow-up system has become very productive and efficient, and the resources are being used in an optimum manner."*
+>
+> - **Mrs. Gauri Kulkarni**, Development Officer & Faculty, Indirect Tax Laws, Nilaya Education
+
+---
+
+**About Nilaya Education**
+
+Nilaya Education has been delivering practical commerce and management education for over 18 years. With a curriculum rooted in real-world application and a student community built over nearly two decades, Nilaya is known for the quality of its teaching. After lockdown, they turned that same attention to quality toward their admissions operation, and adopted ExtraaEdge CRM.
+
+**The Challenge**
+
+Managing student inquiries and follow-ups without a proper system means relying entirely on individual counselor discipline. Leads could slip. Reminders were inconsistent. When new counselors joined, the learning curve was steep. For an institution running an active admission season, that inconsistency had a cost.
+
+**Why ExtraaEdge CRM**
+
+The training and onboarding quality was a deciding factor. New counselors needed to get productive fast. ExtraaEdge's structured onboarding made that happen. The platform itself, with its lead tracking, reminder system, and assignment workflow, took over where manual effort used to fall short.
+
+**The Solution in Action**
+
+From the first admission season on ExtraaEdge, the change was clear. Inquiries tracked properly. Follow-ups logged and reminded. Lead assignment structured and visible. New trainees adapted to the software quickly because the training was good and the interface was clean.
+
+*"Admission season is going really well. Even the new trainees are being able to adapt the software very properly because the trainings are very nice."*
+
+**The Impact**
+
+An efficient team. Optimized resources. No leads falling through. And a BI and analytics function from Akash that brings data visibility to a layer most institutions struggle to reach.
+
+**In Gauri's Own Words**
+
+> *"Inquiries and follow-ups are being managed very properly. Lead tracking is good. Reminders about follow-ups are good and lead assignment system is really nice."*
+
+> *"Overall lead management and follow-up system has become very productive and efficient, and the resources are being used in an optimum manner."*
+
+> *"These guys are really very responsive and solve all of our doubts on a timely basis."*
+
+- Mrs. Gauri Kulkarni, Development Officer & Faculty, Nilaya Education
+
+**A Note on Partnership**
+
+Special recognition to **Jayashri** (CSM), **Ravi** (Account Manager), and **Akash** (BI & Analytics) at ExtraaEdge. Gauri named all three of you. That kind of acknowledgment is earned.
+
+At ExtraaEdge, we exist to help education institutions grow their admissions with clarity, speed, and confidence.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 8. VRaZ Academy
+
+**Customer POC:** Ramswaroop Chaudhary, Co-founder and Director
+**Institution:** VRaZ Academy — IIT-JEE and NEET coaching, 6 years, 6/10 students at 99th percentile
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Charu (Sales Consultant)
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"Leads effectively managed and the fear of missing out on any lead, that percentage reduces to 0."*
+- Ramswaroop Chaudhary, Co-founder and Director, VRaZ Academy
+
+---
+
+𝐕𝐑𝐚𝐙 𝐀𝐜𝐚𝐝𝐞𝐦𝐲 coaches students for IIT-JEE and NEET. 6 years in. This year: 6 out of 10 students above the 99th percentile. In competitive coaching, every student matters, and so does every inquiry.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Before ExtraaEdge, leads lived on Excel sheets. Follow-ups were hard to track. The risk of missing a student inquiry was real, and in a space this competitive, that risk was unacceptable.
+
+*"Otherwise it was too difficult."*
+
+𝐖𝐡𝐲 𝐕𝐑𝐚𝐙 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Ram discovered, five to six months ago, that leads could be managed in a far more structured way without Excel sheets. Once ExtraaEdge was in, the funnel was clear, follow-ups were easy, and the full team had visibility.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> Leads tracked across a clear funnel, no guesswork on next action
+-> Follow-up activity visible: what was done, by whom, on which lead
+-> Admission head can spot where each counselor is performing and where they need support
+-> Dashboards and post-joining reports give a real-time picture of admission health
+
+*"As admission head or marketing head, you have a clear idea to figure out which admission counselor is lacking where and you work on that."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐕𝐑𝐚𝐙
+
+Ramswaroop brings the same precision to admissions that his coaches bring to getting students into IITs. Choosing ExtraaEdge was a deliberate operational upgrade, not an afterthought.
+
+Thank you, **Ramswaroop Chaudhary**, for your trust and for such a clear-eyed recommendation.
+
+Shoutout to **Charu** (Sales Consultant, ExtraaEdge) for the onboarding support, payment flexibility, and coordination that Ram specifically called out.
+
+At ExtraaEdge, we're built to make sure no student lead is ever missed. That is the point.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"I came to know about ExtraaEdge 5 to 6 months ago where I got to know that leads can be managed in a more proper way without maintaining Excel sheets."*
+*"The funnel was very clear and it was very easy to take follow-ups."*
+*"Leads effectively managed and the fear of missing out on any lead, that percentage reduces to 0."*
+- Ramswaroop Chaudhary, Co-founder, VRaZ Academy
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #AdmissionCRM #CompetitiveCoaching #IITCoaching #NEETCoaching #LeadManagement #StudentAdmissions #CustomerSuccess
+
+---
+
+### OUTPUT B — YouTube Description
+
+What happens when a coaching institute producing 99th percentile IIT-JEE results finally applies that same precision to managing student inquiries?
+
+Ramswaroop Chaudhary, Co-founder and Director of VRaZ Academy, shares how ExtraaEdge CRM took his team off Excel sheets and into a clear, trackable, zero-FOMO admissions funnel.
+
+**In this video:**
+- Why Excel sheets were creating missed leads and difficult follow-ups
+- How the funnel clarity from ExtraaEdge changed daily counselor workflow
+- What it means to reduce the fear of missing a lead to 0
+- How Ram uses the dashboard to track and improve individual counselor performance
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #CompetitiveCoaching #IITCoaching #NEETCoaching #EdTech #CustomerTestimonial #AdmissionsEnablement
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"Leads effectively managed and the fear of missing out on any lead, that percentage reduces to 0."*
+>
+> - **Ramswaroop Chaudhary**, Co-founder and Director, VRaZ Academy
+
+---
+
+**About VRaZ Academy**
+
+VRaZ Academy has been coaching students for IIT-JEE and NEET for six years. The results speak: this year, 6 out of 10 students scored above the 99th percentile. In one of India's most competitive education spaces, where results are everything, every student decision matters, starting from the very first inquiry.
+
+**The Challenge**
+
+Before ExtraaEdge, VRaZ managed leads on Excel sheets. It worked, until it didn't. Follow-ups were difficult to track. There was no clear picture of what was done on each lead. The risk of missing an inquiry was always present. For a coaching institute where every student is a real commitment, that uncertainty was a problem worth solving.
+
+*"Otherwise it was too difficult."*
+
+**Why ExtraaEdge CRM**
+
+Ram discovered ExtraaEdge through word of mouth five to six months ago and learned that leads could be managed in a far more structured way. Once the platform was live, the funnel was clear, follow-ups were easy, and the team had real visibility for the first time.
+
+**The Solution in Action**
+
+Every lead now sits in a clear funnel with defined stages. Follow-up activity is logged against each lead, making it visible who did what and when. The admission head has a real-time dashboard to track individual counselor performance, spot where support is needed, and act before anything slips.
+
+*"As admission head or marketing head, you have a clear idea to figure out which admission counselor is lacking where and you work on that counselor and the admission."*
+
+**The Impact**
+
+Zero fear of missing a lead. A smooth, trackable admission process. And counselors who are being developed based on data, not guesswork.
+
+**In Ram's Own Words**
+
+> *"When we implemented ExtraaEdge, the leads got more attention. The funnel was very clear and it was very easy to take follow-ups."*
+
+> *"Leads effectively managed and the fear of missing out on any lead, that percentage reduces to 0."*
+
+> *"I would recommend ExtraaEdge. It makes your process smooth. It increases your counselors' productivity. And the chances for missing out on a lead reduce to almost zero."*
+
+- Ramswaroop Chaudhary, Co-founder and Director, VRaZ Academy
+
+**A Note on Partnership**
+
+Special recognition to **Charu** (Sales Consultant, ExtraaEdge) for the smooth onboarding, payment flexibility, and coordination that Ram highlighted specifically.
+
+At ExtraaEdge, we exist to make sure no student inquiry is ever missed. That is not a feature. That is the purpose.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 9. K11 Fitness Academy
+
+**Customer POC:** Sandesh Kolwankar, Head, Product Training Department
+**Institution:** K11 Fitness Academy — vocational fitness education, 23 years, job-ready graduates and placements
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Arpit (AVP Delivery) · Abhishek / Abhi (CEO, ExtraaEdge)
+**Video URL:** [Add before publishing]
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"ExtraaEdge has made our lives easier and that is what the CRM is supposed to do. Inquiry to admissions ratio has definitely increased."*
+- Sandesh Kolwankar, Head, Product Training Department, K11 Fitness Academy
+
+---
+
+𝐊𝟏𝟏 𝐅𝐢𝐭𝐧𝐞𝐬𝐬 𝐀𝐜𝐚𝐝𝐞𝐦𝐲 has been building careers in fitness for 23 years. Vocational education, job-ready graduates, placement support. As the fitness industry grows, so does demand for K11-certified professionals.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+K11 did not have a crisis. They had a scaling challenge. Increasing inquiries, two teams (marketing and sales) that needed to work in sync, and a CRM that had to be flexible enough to adapt to their specific workflows and stages.
+
+𝐖𝐡𝐲 𝐊𝟏𝟏 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+They have been with ExtraaEdge for over 8 years. What has kept them here: a product that is genuinely user-friendly, a team that modifies the system when requirements change, and an account manager who picks up on Saturdays.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> Multiple custom stages and sub-stages built to K11's specific sales workflow
+-> Sales staff filter productive data properly, time spent on the right leads
+-> Both marketing and sales teams running from the same system with full visibility
+-> Inquiry to admission conversion ratio has measurably increased
+
+*"The sales team finds it extremely user-friendly, and whenever we come up with a specific requirement, they are able to modify the system to meet our requirement."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐊𝟏𝟏
+
+Eight years is not a contract. It is a relationship. Sandesh and the K11 team built that by holding ExtraaEdge to a high standard, and ExtraaEdge stayed by meeting it every time.
+
+Thank you, **Sandesh Kolwankar**, for 8 years of partnership and for saying what you said on camera.
+
+Shoutout to **Arpit** (AVP Delivery, ExtraaEdge) for 8 years of showing up. One call away, one WhatsApp away, weekdays and weekends. That is the standard.
+
+At ExtraaEdge, long relationships are earned by doing what you said you would. Every time.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"We have been using this CRM for more than 8 years now, and both the marketing and sales teams are extremely happy with it."*
+*"ExtraaEdge has made our lives easier and that is what the CRM is supposed to do."*
+*"Inquiry to admissions ratio has definitely increased."*
+- Sandesh Kolwankar, Head, Product Training Department, K11 Fitness Academy
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #FitnessEducation #VocationalEducation #AdmissionCRM #CustomerSuccess #8Years #EducationIndia #LeadManagement
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does an 8-year partnership with an admissions CRM look like in practice?
+
+Sandesh Kolwankar, Head of Product Training at K11 Fitness Academy, shares how ExtraaEdge CRM has supported their admissions and sales teams for over 8 years, with custom workflows, a user-friendly interface, and an account manager who picks up on Saturdays.
+
+**In this video:**
+- How K11 uses ExtraaEdge across both marketing and sales teams
+- Why custom stages and sub-stages built to their specific workflow made the difference
+- How filtering productive data improved counselor time and conversion ratio
+- What 8 years of a genuine partnership actually looks like
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #FitnessEducation #VocationalEducation #EdTech #CustomerTestimonial #AdmissionsEnablement #8YearPartnership
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"ExtraaEdge has made our lives easier and that is what the CRM is supposed to do. Inquiry to admissions ratio has definitely increased."*
+>
+> - **Sandesh Kolwankar**, Head, Product Training Department, K11 Fitness Academy
+
+---
+
+**About K11 Fitness Academy**
+
+K11 Fitness Academy has been building careers in fitness for 23 years. Through vocational education built around real industry requirements, K11 produces job-ready fitness professionals and supports them with placements. As the fitness industry grows and demand for certified professionals rises, K11's admissions operation grows with it. They have been managing that growth with ExtraaEdge CRM for over 8 years.
+
+**The Challenge**
+
+K11's challenge was not failure. It was scale. Increasing inquiry volume, two teams (marketing and sales) needing to stay aligned, and a CRM that had to be flexible enough to match K11's specific workflows rather than forcing the team to work around a rigid system.
+
+**Why ExtraaEdge CRM**
+
+Eight years of continued use is the clearest answer. ExtraaEdge is user-friendly for the sales team, which matters when the team is using it every day. When K11 comes with a specific requirement, the ExtraaEdge team builds it. That responsiveness over 8 years is what has made the relationship durable.
+
+**The Solution in Action**
+
+Custom stages and sub-stages were built specifically for K11's sales workflow. Data filtering tools help the sales team focus on productive leads rather than wasting time on low-probability inquiries. Both marketing and sales now operate from a shared system with full visibility into where each lead is and what action is needed.
+
+*"There are multiple stages available, sub-stages, convertibilities added by ExtraaEdge as per our request. Using all these features, we are able to filter the data properly and target the productive data."*
+
+**The Impact**
+
+Inquiry to admissions ratio has increased. Both teams are happy. And a decade-long partnership has produced a level of trust where Arpit, their account manager since 2018, is one WhatsApp message away for any team member on any day of the week.
+
+**In Sandesh's Own Words**
+
+> *"We have been using this CRM strategy for more than 8 years now, and both the marketing and sales teams are extremely happy with it."*
+
+> *"ExtraaEdge has made our lives easier and that is what the CRM is supposed to do."*
+
+> *"Arpit has been our accounts manager since the time we started, back in 2018. He's just one call away or one WhatsApp message away. He has always been there, whether it is technical queries or any new requirement."*
+
+- Sandesh Kolwankar, Head, Product Training Department, K11 Fitness Academy
+
+**A Note on Partnership**
+
+Special recognition to **Arpit** (AVP Delivery, ExtraaEdge) for 8 years of consistent, always-available support. And to **Abhi** (CEO, ExtraaEdge) for staying accessible to the team, not just in the early days, but throughout.
+
+At ExtraaEdge, we build long relationships by showing up every time.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 10. Finxpert Institute (formerly BSE Institute), Mumbai
+
+**Customer POC:** Subeer Das, Finxpert Institute (formerly Bombay Stock Exchange Institute)
+**Institution:** Finxpert Institute — data science, finance, AI, fintech. Located opposite CST, Mumbai. 6 years with ExtraaEdge.
+**Product:** ExtraaEdge CRM + VidyaGPT (AI)
+**ExtraaEdge Team:** [Account Manager, female, not named in transcript]
+**Video URL:** [Add before publishing]
+**Focus:** AI and Vidya AI angle
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"About a 3x improvement in the lead quality, the pitches and all those things. Support has always been a plus point for ExtraaEdge, and that is the reason we have never even thought of moving out to some other CRM."*
+- Subeer Das, Finxpert Institute (formerly BSE Institute), Mumbai
+
+---
+
+𝐅𝐢𝐧𝐱𝐩𝐞𝐫𝐭 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞 (formerly BSE Institute) sits opposite CST in Mumbai, the financial capital of India. Data science, finance, artificial intelligence, fintech. Undergraduate and postgraduate programs affiliated to recognized universities. Six years with ExtraaEdge.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+A rebranding from BSE Institute to Finxpert, a new admission season, and a technology environment moving faster than ever. Finxpert needed a CRM that kept up: AI-powered calling, smart reporting, and a team that stayed with them through the change.
+
+𝐖𝐡𝐲 𝐅𝐢𝐧𝐱𝐩𝐞𝐫𝐭 𝐒𝐭𝐚𝐲𝐞𝐝 𝐰𝐢𝐭𝐡 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Six years in, not once did they consider switching. The reason is consistent: support that does not fade, and a product that keeps evolving. VidyaGPT for counselor scripting. Agentic AI calling integrated directly into the CRM. AI-driven reporting that any layman can run.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> Agentic AI for database calling, running through the ExtraaEdge CRM
+-> VidyaGPT: counselors generate pitch scripts and reports through simple prompts
+-> AI-powered reporting: any team member pulls meaningful data by typing what they need
+-> 3x improvement in lead quality and pitch effectiveness over the course of the partnership
+
+*"A bot does most part of our calling and that calling happens through the CRM. We are all geared up for the new challenges, the future which is almost here."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐅𝐢𝐧𝐱𝐩𝐞𝐫𝐭
+
+Subeer Das has been with ExtraaEdge since its early days and has pushed the product forward the whole time. Six years of that mindset is why the team keeps calling, not the other way around.
+
+Thank you, **Subeer Das**, for 6 years, for the honest assessment, and for holding us to a high standard.
+
+At ExtraaEdge, this is what we build toward: a customer six years in who says, without hesitation, they have never thought of leaving.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"We started using ExtraaEdge and then over 5-6 years they have done tremendous improvement in marketing automations, including VidyaGPT, a very helpful tool for counselors."*
+*"A bot does most part of our calling and that calling happens through the CRM."*
+*"About a 3x improvement in lead quality, the pitches and all those things."*
+- Subeer Das, Finxpert Institute (formerly BSE Institute), Mumbai
+
+#ExtraaEdge #VidyaAI #VidyaGPT #AdmissionsEnablement #EdTech #AdmissionCRM #AIinEducation #FinanceEducation #MumbaiEducation #CustomerSuccess #6Years
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does six years with an admissions CRM actually look like, when that CRM has kept evolving alongside you?
+
+Subeer Das of Finxpert Institute (formerly BSE Institute), Mumbai, shares how ExtraaEdge CRM has grown from a CRM partner in their early days to an AI-powered platform running agentic calling, VidyaGPT-assisted scripts, and AI-driven reports that anyone on the team can use.
+
+**In this video:**
+- How ExtraaEdge has evolved over 6 years from CRM to AI-powered admissions platform
+- How agentic AI calling is now integrated directly into the CRM workflow
+- What VidyaGPT does for counselors: pitch scripts, report generation, real-time prompts
+- Why support, consistently excellent over 6 years, is the reason Finxpert has never considered switching
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #VidyaAI #VidyaGPT #AdmissionsCRM #AIinEducation #FinanceEducation #EdTech #CustomerTestimonial #AdmissionsEnablement
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"About a 3x improvement in the lead quality, the pitches and all those things. Support has always been a plus point for ExtraaEdge, and that is the reason we have never even thought of moving out to some other CRM."*
+>
+> - **Subeer Das**, Finxpert Institute (formerly BSE Institute), Mumbai
+
+---
+
+**About Finxpert Institute**
+
+Finxpert Institute, formerly the Bombay Stock Exchange Institute, is located opposite Chhatrapati Shivaji Maharaj Terminus in the heart of Mumbai. Offering programs in data science, finance, artificial intelligence, and fintech at undergraduate and postgraduate levels, Finxpert sits at the intersection of financial education and emerging technology. Their students are prepared not just for the finance industry of today, but for where it is going.
+
+**The Challenge**
+
+A complete rebrand from BSE Institute to Finxpert, a new admission season, and a fast-moving AI and marketing automation environment. Finxpert needed a CRM that could keep up, not just with their volume but with their direction of travel.
+
+**Why ExtraaEdge CRM**
+
+Six years. Never considered switching. The consistent answer, year after year, is the same: support that does not drop off, and a product that keeps improving. When ExtraaEdge introduced VidyaGPT, Finxpert adopted it. When agentic AI calling was available, they integrated it.
+
+**The Solution in Action**
+
+Today, a bot handles most of Finxpert's database calling, running through the ExtraaEdge CRM. VidyaGPT helps counselors generate pitch scripts and pull reports by simply typing what they need. AI-powered reporting means any team member, regardless of technical skill, can get the data they are looking for in seconds.
+
+*"A bot does most part of our calling and that calling happens through the CRM. So we are all geared up for the new challenges, the future which is almost here."*
+
+**The Impact**
+
+3x improvement in lead quality and pitch effectiveness. A team that is fully AI-enabled in its day-to-day admissions work. And an account manager who is, by Subeer's description, one phone call away and always ready.
+
+**In Subeer's Own Words**
+
+> *"We started using ExtraaEdge and over the last 5-6 years, they have done a tremendous level of improvement as far as marketing automations are concerned, which includes VidyaGPT, a very helpful tool for counselors."*
+
+> *"The entire generation of reports has become very, very easy. Even a layman can start generating reports by just typing a few prompts."*
+
+> *"About a 3x improvement in lead quality, the pitches and all those things. Support has always been a plus point for ExtraaEdge, and that is the reason we have never even thought of moving out."*
+
+- Subeer Das, Finxpert Institute (formerly BSE Institute), Mumbai
+
+**A Note on Partnership**
+
+Six years. That is the story. At ExtraaEdge, we earn long relationships one season at a time.
+
+---
+
+_Entry logged: 2026-04-08_
+
+---
+
+## 11. Jaipuria Group of Educational Institutions
+
+**Customer POC:** Hans Singh Rajput, Senior Manager, Marketing and Social Media
+**Institution:** Jaipuria Group of Educational Institutions — 25+ K-12 schools across Northern India, 2 management colleges, 5 preschools, teacher training academy
+**Product:** ExtraaEdge CRM
+**ExtraaEdge Team:** Diksha (Senior CSM)
+**Video URL:** [Add before publishing]
+**Note:** This is the Jaipuria Group (HQ/conglomerate level), distinct from Entry #3 (Seth Anandram Jaipuria School, Vasundhara, Ghaziabad — individual school)
+**Date Written:** 2026-04-08
+
+---
+
+### OUTPUT A — LinkedIn Post
+
+*"With the help of ExtraaEdge, we will try to secure 30 to 40% more admissions."*
+- Hans Singh Rajput, Senior Manager, Marketing and Social Media, Jaipuria Group of Educational Institutions
+
+---
+
+𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚 𝐆𝐫𝐨𝐮𝐩 𝐨𝐟 𝐄𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐬: 25+ K-12 schools across Northern India, 2 management colleges, 5 preschools, and a teacher training academy. One of North India's most established education conglomerates.
+
+𝐓𝐡𝐞 𝐂𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞
+
+Admissions at this scale requires more than effort. It requires systems. Jaipuria Group needed to streamline admissions across multiple institution types, optimize manpower, and build a data record that supports decisions years from now.
+
+*"We want to ensure that whatever we discuss in the future is not based on random judgments but on pure facts and analysis."*
+
+𝐖𝐡𝐲 𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚 𝐆𝐫𝐨𝐮𝐩 𝐂𝐡𝐨𝐬𝐞 𝐄𝐱𝐭𝐫𝐚𝐚𝐄𝐝𝐠𝐞
+
+Strong market reputation. A team that stayed present through a long and complex onboarding. And a platform that can handle the layered complexity of K-12 schools, management colleges, and preschools under one umbrella.
+
+𝐓𝐡𝐞 𝐒𝐡𝐢𝐟𝐭
+
+-> Admissions processes streamlined across multiple campuses and institution types
+-> Manpower optimized: right people on the right tasks, tracked and visible
+-> Data-driven decision-making available at every level, from daily operations to annual review
+-> A permanent season-by-season data record: what worked, what did not, in black and white
+
+*"They are here with us as and when we need to present it to the management or analyze it internally."*
+
+𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧𝐢𝐧𝐠 𝐉𝐚𝐢𝐩𝐮𝐫𝐢𝐚 𝐆𝐫𝐨𝐮𝐩
+
+Hans Singh Rajput and the Jaipuria Group made a large, multi-campus technology adoption work. They invested in onboarding, stayed through it, and came out with a clear and ambitious target: 30 to 40% more admissions.
+
+Thank you, **Hans Singh Rajput**, for your trust and for sharing where Jaipuria Group is headed.
+
+Shoutout to **Diksha** (Senior CSM, ExtraaEdge) for consistent support across a group with real scale and real complexity.
+
+At ExtraaEdge, we are built for groups like this. 25+ schools or a single campus, the fundamentals are the same: data, visibility, and a team that shows up.
+
+Enabling admissions. One institution. One counselor. One student at a time.
+
+[VIDEO URL, add before posting]
+
+*"With the help of ExtraaEdge, we will try to secure 30 to 40% more admissions."*
+*"Whatever we will be discussing years from now will not be based on random judgments but on pure facts and analysis."*
+*"The team has been really helpful and we look forward to having a very fruitful partnership with them."*
+- Hans Singh Rajput, Senior Manager, Marketing & Social Media, Jaipuria Group of Educational Institutions
+
+#ExtraaEdge #AdmissionsEnablement #EdTech #K12Education #AdmissionCRM #SchoolAdmissions #HigherEducation #NorthIndia #CustomerSuccess #EducationIndia #SchoolLeadership
+
+---
+
+### OUTPUT B — YouTube Description
+
+What does it look like when one of North India's largest education conglomerates, 25+ K-12 schools and multiple management colleges, brings its entire admissions operation onto one platform?
+
+Hans Singh Rajput, Senior Manager of Marketing and Social Media at Jaipuria Group of Educational Institutions, shares how ExtraaEdge CRM is helping the group streamline admissions, optimize manpower, and build the data foundation for decisions not just this season, but years from now.
+
+**In this video:**
+- What drove Jaipuria Group to adopt ExtraaEdge across a multi-campus, multi-institution setup
+- How the onboarding process worked for a group of this scale
+- Why data-driven admissions is not just about this year, but about building a record for the future
+- What 30 to 40% more admissions looks like as a target
+
+---
+
+**About ExtraaEdge**
+India's leading Admissions CRM, purpose-built for education institutions.
+Trusted by 500+ education brands across India and globally.
+Vidya AI Suite: VidyaGPT | VidyaPulse | VidyaAgents
+
+🌐 www.extraaedge.com | www.getvidya.ai
+📩 Book a free demo: www.extraaedge.com
+📌 Follow ExtraaEdge on LinkedIn for more customer stories
+
+#ExtraaEdge #AdmissionsCRM #K12Education #SchoolAdmissions #HigherEducation #EdTech #CustomerTestimonial #AdmissionsEnablement #NorthIndia
+
+---
+
+### OUTPUT C — Long-Form Testimonial (Notion / Website)
+
+> *"With the help of ExtraaEdge, we will try to secure 30 to 40% more admissions."*
+>
+> - **Hans Singh Rajput**, Senior Manager, Marketing and Social Media, Jaipuria Group of Educational Institutions
+
+---
+
+**About Jaipuria Group of Educational Institutions**
+
+The Jaipuria Group of Educational Institutions is one of North India's most established education conglomerates. Across 25+ K-12 schools in Northern India, 2 management colleges, 5 preschools, and a teacher training academy, the group covers education at every level from early childhood to postgraduate management. Admissions across this portfolio is not a single-campus challenge. It is a multi-institution, multi-team, multi-city operation.
+
+**The Challenge**
+
+When admissions was growing and the group wanted to move from effort-based processes to data-driven ones, it needed a system that could handle the complexity. Manpower needed to be optimized across campuses. Reports needed to be ready for management presentations at any time. And the group wanted a record it could look back on years from now to understand what worked and what did not.
+
+*"We want to ensure that whatever we discuss in the future is not based on random judgments but on pure facts and analysis."*
+
+**Why ExtraaEdge CRM**
+
+Market reputation was part of the decision. But more importantly, ExtraaEdge's team was present through a long onboarding process with a group of this scale. When the orientation was done, the system worked, and the team stayed accessible.
+
+**The Solution in Action**
+
+Admissions workflows now run across the Jaipuria Group's institutions with proper tracking and visibility. Manpower allocation is informed by data. Reports are ready for management on demand. And the data being built up season by season will serve as the factual foundation for future strategy.
+
+*"Technology plays a pivotal part in ensuring that we have all the data and reports that we need, streamlined and here with us as and when we need to present it to the management or analyze it internally."*
+
+**The Impact**
+
+A group-wide admissions system is now operational. The target is clear: 30 to 40% more admissions with ExtraaEdge as the operational backbone. And the data foundation being built now will make every future season sharper.
+
+**In Hans's Own Words**
+
+> *"Admissions was something that definitely required streamlining, and that is one of the reasons we went for ExtraaEdge since it has a good reputation in the market."*
+
+> *"Once the onboarding was done, it has been smooth functioning ever since, and it is really helping us monitor the progress as far as our admissions are concerned."*
+
+> *"With the help of ExtraaEdge, we will try to secure 30 to 40% more admissions."*
+
+- Hans Singh Rajput, Senior Manager, Marketing and Social Media, Jaipuria Group of Educational Institutions
+
+**A Note on Partnership**
+
+Special recognition to **Diksha** (Senior CSM, ExtraaEdge) for consistent support through a complex, multi-campus onboarding and beyond.
+
+At ExtraaEdge, we are built to scale with institutions as they grow. 1 campus or 25+, the mission is the same.
+
+---
+
+_Entry logged: 2026-04-08_
